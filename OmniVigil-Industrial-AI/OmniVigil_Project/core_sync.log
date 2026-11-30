@@ -1,0 +1,1972 @@
+--- OmniVigil: Industrial Edge AI Core System Starting ---
+[OmniVigil Vision] Hardware camera detected and online.
+[14:45:41] Temp: 88.59C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:45:42] Temp: 70.72C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:43] Temp: 94.09C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:45:44] Temp: 82.32C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:45] Temp: 73.69C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:46] Temp: 85.84C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:45:47] Temp: 85.69C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:45:48] Temp: 66.35C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:50] Temp: 79.66C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:51] Temp: 62.07C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:52] Temp: 88.57C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:45:53] Temp: 73.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:54] Temp: 80.5C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:55] Temp: 94.01C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:45:56] Temp: 55.43C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:57] Temp: 54.59C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:58] Temp: 69.49C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:45:59] Temp: 50.15C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:00] Temp: 69.28C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:01] Temp: 53.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:02] Temp: 65.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:03] Temp: 58.41C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:04] Temp: 93.26C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:05] Temp: 94.99C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:06] Temp: 52.26C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:07] Temp: 51.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:08] Temp: 86.47C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:09] Temp: 79.78C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:10] Temp: 86.47C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:11] Temp: 93.29C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:12] Temp: 62.9C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:13] Temp: 85.44C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:14] Temp: 61.88C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:15] Temp: 63.41C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:16] Temp: 72.92C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:17] Temp: 51.24C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:18] Temp: 62.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:19] Temp: 84.25C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:20] Temp: 77.16C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:21] Temp: 93.16C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:22] Temp: 78.93C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:23] Temp: 74.1C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:24] Temp: 78.23C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:25] Temp: 72.94C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:26] Temp: 81.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:27] Temp: 62.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:28] Temp: 81.51C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:29] Temp: 85.18C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:30] Temp: 75.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:31] Temp: 72.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:33] Temp: 85.14C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:34] Temp: 78.95C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:35] Temp: 60.39C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:36] Temp: 62.95C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:37] Temp: 87.92C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:38] Temp: 77.02C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:39] Temp: 78.06C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:40] Temp: 64.16C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:41] Temp: 68.54C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:42] Temp: 94.28C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:43] Temp: 80.67C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:44] Temp: 73.44C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:45] Temp: 75.44C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:46] Temp: 88.86C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:47] Temp: 85.16C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:48] Temp: 58.71C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:49] Temp: 77.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:50] Temp: 87.6C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:51] Temp: 67.24C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:52] Temp: 52.73C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:53] Temp: 62.7C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:54] Temp: 77.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:55] Temp: 50.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:56] Temp: 86.22C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:46:57] Temp: 78.57C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:58] Temp: 74.69C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:46:59] Temp: 89.99C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:47:00] Temp: 62.47C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:01] Temp: 81.83C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:02] Temp: 53.87C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:03] Temp: 79.82C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:04] Temp: 79.02C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:05] Temp: 56.62C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:06] Temp: 50.34C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:07] Temp: 61.71C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:08] Temp: 57.87C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:09] Temp: 69.69C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:11] Temp: 77.23C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:12] Temp: 84.52C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:13] Temp: 55.96C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:14] Temp: 57.7C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:15] Temp: 93.88C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:47:16] Temp: 55.98C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:47:17] Temp: 65.41C | Defect: 0.0 | Status: System Healthy | Interlock: RUN--- OmniVigil: Industrial Edge AI Core System Starting ---
+[OmniVigil Vision] Hardware camera detected and online.
+[14:49:34] Temp: 52.82C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:35] Temp: 51.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:36] Temp: 68.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:37] Temp: 91.93C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:49:38] Temp: 91.06C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:49:39] Temp: 79.63C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:40] Temp: 76.4C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:41] Temp: 87.7C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:49:42] Temp: 73.08C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:43] Temp: 52.59C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:44] Temp: 60.26C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:45] Temp: 69.87C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:46] Temp: 65.75C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:47] Temp: 60.74C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:48] Temp: 51.56C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:49] Temp: 82.09C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:50] Temp: 82.95C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:51] Temp: 58.0C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:53] Temp: 77.04C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:54] Temp: 93.82C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:49:55] Temp: 87.73C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:49:56] Temp: 88.07C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:49:57] Temp: 82.03C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:58] Temp: 65.55C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:49:59] Temp: 60.17C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:50:00] Temp: 66.52C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:50:01] Temp: 87.03C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:02] Temp: 53.01C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[14:50:03] Temp: 63.3C | Defect: 0.57 | Status: System Healthy | Interlock: RUN
+[14:50:04] Temp: 58.87C | Defect: 0.44 | Status: System Healthy | Interlock: RUN
+[14:50:05] Temp: 94.83C | Defect: 0.48 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:06] Temp: 89.25C | Defect: 0.57 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:07] Temp: 75.79C | Defect: 0.7 | Status: System Healthy | Interlock: RUN
+[14:50:08] Temp: 63.26C | Defect: 0.84 | Status: System Healthy | Interlock: RUN
+[14:50:09] Temp: 76.26C | Defect: 1.06 | Status: System Healthy | Interlock: RUN
+[14:50:10] Temp: 82.21C | Defect: 1.15 | Status: System Healthy | Interlock: RUN
+[14:50:11] Temp: 75.48C | Defect: 1.15 | Status: System Healthy | Interlock: RUN
+[14:50:12] Temp: 57.93C | Defect: 1.18 | Status: System Healthy | Interlock: RUN
+[14:50:13] Temp: 57.36C | Defect: 0.79 | Status: System Healthy | Interlock: RUN
+[14:50:14] Temp: 67.43C | Defect: 0.96 | Status: System Healthy | Interlock: RUN
+[14:50:15] Temp: 50.96C | Defect: 0.31 | Status: System Healthy | Interlock: RUN
+[14:50:16] Temp: 79.18C | Defect: 0.38 | Status: System Healthy | Interlock: RUN
+[14:50:17] Temp: 79.61C | Defect: 0.93 | Status: System Healthy | Interlock: RUN
+[14:50:18] Temp: 76.23C | Defect: 0.85 | Status: System Healthy | Interlock: RUN
+[14:50:19] Temp: 81.19C | Defect: 0.91 | Status: System Healthy | Interlock: RUN
+[14:50:20] Temp: 91.99C | Defect: 0.92 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:21] Temp: 75.1C | Defect: 0.86 | Status: System Healthy | Interlock: RUN
+[14:50:22] Temp: 73.49C | Defect: 0.87 | Status: System Healthy | Interlock: RUN
+[14:50:23] Temp: 94.94C | Defect: 0.86 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:24] Temp: 50.85C | Defect: 0.76 | Status: System Healthy | Interlock: RUN
+[14:50:25] Temp: 88.82C | Defect: 1.17 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:26] Temp: 90.06C | Defect: 1.31 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:27] Temp: 66.89C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:50:28] Temp: 64.48C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:50:29] Temp: 89.79C | Defect: 1.64 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:30] Temp: 59.24C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:50:31] Temp: 90.21C | Defect: 1.58 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:32] Temp: 78.06C | Defect: 1.36 | Status: System Healthy | Interlock: RUN
+[14:50:34] Temp: 76.05C | Defect: 1.4 | Status: System Healthy | Interlock: RUN
+[14:50:35] Temp: 50.14C | Defect: 1.42 | Status: System Healthy | Interlock: RUN
+[14:50:36] Temp: 60.61C | Defect: 1.41 | Status: System Healthy | Interlock: RUN
+[14:50:37] Temp: 76.69C | Defect: 1.32 | Status: System Healthy | Interlock: RUN
+[14:50:38] Temp: 53.28C | Defect: 1.31 | Status: System Healthy | Interlock: RUN
+[14:50:39] Temp: 64.65C | Defect: 1.38 | Status: System Healthy | Interlock: RUN
+[14:50:40] Temp: 72.15C | Defect: 1.37 | Status: System Healthy | Interlock: RUN
+[14:50:41] Temp: 69.01C | Defect: 1.35 | Status: System Healthy | Interlock: RUN
+[14:50:42] Temp: 66.83C | Defect: 1.34 | Status: System Healthy | Interlock: RUN
+[14:50:43] Temp: 63.71C | Defect: 1.35 | Status: System Healthy | Interlock: RUN
+[14:50:44] Temp: 86.5C | Defect: 1.32 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:45] Temp: 66.44C | Defect: 1.24 | Status: System Healthy | Interlock: RUN
+[14:50:46] Temp: 74.77C | Defect: 1.31 | Status: System Healthy | Interlock: RUN
+[14:50:47] Temp: 51.46C | Defect: 1.31 | Status: System Healthy | Interlock: RUN
+[14:50:48] Temp: 68.29C | Defect: 1.3 | Status: System Healthy | Interlock: RUN
+[14:50:49] Temp: 88.34C | Defect: 1.5 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:50] Temp: 74.04C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:50:51] Temp: 88.18C | Defect: 1.56 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:52] Temp: 89.58C | Defect: 1.55 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:53] Temp: 71.42C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[14:50:54] Temp: 83.89C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:50:55] Temp: 85.49C | Defect: 1.57 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:56] Temp: 56.44C | Defect: 1.5 | Status: System Healthy | Interlock: RUN
+[14:50:57] Temp: 89.75C | Defect: 1.56 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:50:58] Temp: 78.57C | Defect: 1.44 | Status: System Healthy | Interlock: RUN
+[14:50:59] Temp: 57.78C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:51:00] Temp: 66.54C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[14:51:01] Temp: 76.7C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:51:02] Temp: 63.62C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:51:03] Temp: 88.41C | Defect: 1.57 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:51:04] Temp: 57.39C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:51:05] Temp: 77.56C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:51:06] Temp: 51.55C | Defect: 1.47 | Status: System Healthy | Interlock: RUN
+[14:51:07] Temp: 84.28C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:51:08] Temp: 67.53C | Defect: 1.56 | Status: System Healthy | Interlock: RUN
+[14:51:09] Temp: 90.16C | Defect: 1.49 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:51:10] Temp: 64.06C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[14:51:11] Temp: 76.3C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[14:51:13] Temp: 74.32C | Defect: 1.5 | Status: System Healthy | Interlock: RUN
+[14:51:14] Temp: 85.42C | Defect: 1.54 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:51:15] Temp: 72.14C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:51:16] Temp: 63.15C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:51:17] Temp: 75.47C | Defect: 1.46 | Status: System Healthy | Interlock: RUN
+[14:51:18] Temp: 84.48C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[14:51:19] Temp: 93.66C | Defect: 1.53 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:51:20] Temp: 72.02C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:51:21] Temp: 53.43C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[14:51:22] Temp: 64.2C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:51:23] Temp: 71.32C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:51:24] Temp: 56.97C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:51:25] Temp: 91.1C | Defect: 1.51 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:51:26] Temp: 63.26C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[14:51:27] Temp: 50.59C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[14:51:28] Temp: 50.75C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[14:51:29] Temp: 58.91C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[14:51:30] Temp: 83.75C | Defect: 1.56 | Status: System Healthy | Interlock: RUN
+[14:51:31] Temp: 51.56C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[14:51:32] Temp: 66.59C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[14:51:33] Temp: 74.52C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:51:34] Temp: 71.22C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:51:35] Temp: 86.54C | Defect: 1.48 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:51:36] Temp: 72.55C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:51:37] Temp: 79.17C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:51:38] Temp: 58.01C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:51:39] Temp: 71.0C | Defect: 1.57 | Status: System Healthy | Interlock: RUN
+[14:51:40] Temp: 60.27C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:51:41] Temp: 89.91C | Defect: 1.59 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:51:42] Temp: 83.93C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:51:43] Temp: 75.68C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:51:44] Temp: 53.2C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:51:45] Temp: 62.06C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:51:46] Temp: 82.98C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:51:47] Temp: 65.29C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:51:48] Temp: 67.31C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:51:49] Temp: 69.86C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:51:50] Temp: 50.0C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:51:51] Temp: 83.15C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:51:53] Temp: 57.07C | Defect: 1.64 | Status: System Healthy | Interlock: RUN
+[14:51:54] Temp: 77.94C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:51:55] Temp: 53.13C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:51:56] Temp: 62.2C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:51:57] Temp: 73.94C | Defect: 1.7 | Status: System Healthy | Interlock: RUN
+[14:51:58] Temp: 79.02C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:51:59] Temp: 72.25C | Defect: 1.56 | Status: System Healthy | Interlock: RUN
+[14:52:00] Temp: 91.24C | Defect: 1.57 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:01] Temp: 86.43C | Defect: 1.59 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:02] Temp: 73.53C | Defect: 1.57 | Status: System Healthy | Interlock: RUN
+[14:52:03] Temp: 53.94C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[14:52:04] Temp: 66.48C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:05] Temp: 65.41C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:06] Temp: 55.83C | Defect: 1.5 | Status: System Healthy | Interlock: RUN
+[14:52:07] Temp: 58.86C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:52:08] Temp: 53.14C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:52:09] Temp: 65.66C | Defect: 1.56 | Status: System Healthy | Interlock: RUN
+[14:52:10] Temp: 77.38C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:52:11] Temp: 72.14C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:12] Temp: 76.17C | Defect: 1.5 | Status: System Healthy | Interlock: RUN
+[14:52:13] Temp: 85.93C | Defect: 1.51 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:14] Temp: 85.33C | Defect: 1.48 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:15] Temp: 85.47C | Defect: 1.54 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:16] Temp: 84.83C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:52:17] Temp: 68.72C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:18] Temp: 60.27C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:52:19] Temp: 93.71C | Defect: 1.53 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:20] Temp: 53.91C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:52:21] Temp: 80.69C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:52:22] Temp: 69.62C | Defect: 1.5 | Status: System Healthy | Interlock: RUN
+[14:52:23] Temp: 63.09C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:24] Temp: 61.73C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:25] Temp: 54.31C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:52:26] Temp: 93.84C | Defect: 1.55 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:27] Temp: 59.24C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[14:52:28] Temp: 79.61C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:52:29] Temp: 53.09C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:52:30] Temp: 92.75C | Defect: 1.54 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:31] Temp: 75.32C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:52:33] Temp: 59.57C | Defect: 1.57 | Status: System Healthy | Interlock: RUN
+[14:52:34] Temp: 51.3C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[14:52:35] Temp: 58.08C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:52:36] Temp: 64.97C | Defect: 1.58 | Status: System Healthy | Interlock: RUN
+[14:52:37] Temp: 92.09C | Defect: 1.5 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:38] Temp: 54.99C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:52:39] Temp: 80.63C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:52:40] Temp: 63.65C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:52:41] Temp: 50.92C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:52:42] Temp: 64.0C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:52:43] Temp: 54.15C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:52:44] Temp: 70.97C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[14:52:45] Temp: 54.47C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:46] Temp: 83.6C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:47] Temp: 74.93C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:52:48] Temp: 67.76C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:52:49] Temp: 51.51C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:52:50] Temp: 54.61C | Defect: 1.44 | Status: System Healthy | Interlock: RUN
+[14:52:51] Temp: 88.91C | Defect: 1.44 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:52:52] Temp: 62.83C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:52:53] Temp: 66.48C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:52:54] Temp: 82.07C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:52:55] Temp: 54.01C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:52:56] Temp: 65.11C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:52:57] Temp: 84.57C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:52:58] Temp: 50.13C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[14:52:59] Temp: 63.91C | Defect: 1.47 | Status: System Healthy | Interlock: RUN
+[14:53:00] Temp: 92.09C | Defect: 1.5 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:01] Temp: 85.78C | Defect: 1.38 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:02] Temp: 51.28C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[14:53:03] Temp: 71.01C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:53:04] Temp: 60.54C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:53:05] Temp: 52.81C | Defect: 1.64 | Status: System Healthy | Interlock: RUN
+[14:53:06] Temp: 77.19C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:53:07] Temp: 61.76C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:08] Temp: 52.92C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:53:09] Temp: 92.48C | Defect: 1.59 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:10] Temp: 85.0C | Defect: 1.47 | Status: System Healthy | Interlock: RUN
+[14:53:12] Temp: 89.42C | Defect: 1.6 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:13] Temp: 73.92C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:14] Temp: 81.99C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:15] Temp: 73.61C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:16] Temp: 69.49C | Defect: 1.58 | Status: System Healthy | Interlock: RUN
+[14:53:17] Temp: 75.07C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:18] Temp: 73.21C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:53:19] Temp: 78.7C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:53:20] Temp: 86.03C | Defect: 1.61 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:21] Temp: 72.49C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:53:22] Temp: 85.09C | Defect: 1.63 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:23] Temp: 51.17C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:53:24] Temp: 81.98C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:25] Temp: 74.23C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:53:26] Temp: 61.69C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:27] Temp: 82.15C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:53:28] Temp: 68.64C | Defect: 1.64 | Status: System Healthy | Interlock: RUN
+[14:53:29] Temp: 59.92C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:30] Temp: 54.25C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:53:31] Temp: 92.95C | Defect: 1.62 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:32] Temp: 87.35C | Defect: 1.61 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:33] Temp: 54.82C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:53:34] Temp: 60.68C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:53:35] Temp: 80.06C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:53:36] Temp: 85.81C | Defect: 1.59 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:37] Temp: 59.44C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:53:38] Temp: 93.94C | Defect: 1.58 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:39] Temp: 93.32C | Defect: 1.58 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:40] Temp: 74.15C | Defect: 1.56 | Status: System Healthy | Interlock: RUN
+[14:53:41] Temp: 66.54C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:53:42] Temp: 79.92C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:53:43] Temp: 94.48C | Defect: 1.58 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:44] Temp: 73.43C | Defect: 1.58 | Status: System Healthy | Interlock: RUN
+[14:53:45] Temp: 94.81C | Defect: 1.58 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:47] Temp: 80.85C | Defect: 1.56 | Status: System Healthy | Interlock: RUN
+[14:53:48] Temp: 59.36C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:53:49] Temp: 71.2C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:53:50] Temp: 54.49C | Defect: 1.58 | Status: System Healthy | Interlock: RUN
+[14:53:51] Temp: 55.12C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:52] Temp: 68.39C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:53:53] Temp: 71.84C | Defect: 1.23 | Status: System Healthy | Interlock: RUN
+[14:53:54] Temp: 57.09C | Defect: 1.46 | Status: System Healthy | Interlock: RUN
+[14:53:55] Temp: 63.8C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:56] Temp: 88.87C | Defect: 1.6 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:53:57] Temp: 72.42C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:53:58] Temp: 79.07C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:53:59] Temp: 78.34C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:54:00] Temp: 78.99C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[14:54:01] Temp: 60.94C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:54:02] Temp: 79.29C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:54:03] Temp: 66.49C | Defect: 1.08 | Status: System Healthy | Interlock: RUN
+[14:54:04] Temp: 71.88C | Defect: 1.18 | Status: System Healthy | Interlock: RUN
+[14:54:05] Temp: 81.78C | Defect: 1.16 | Status: System Healthy | Interlock: RUN
+[14:54:06] Temp: 52.97C | Defect: 1.18 | Status: System Healthy | Interlock: RUN
+[14:54:07] Temp: 50.07C | Defect: 1.21 | Status: System Healthy | Interlock: RUN
+[14:54:08] Temp: 76.85C | Defect: 1.21 | Status: System Healthy | Interlock: RUN
+[14:54:09] Temp: 63.64C | Defect: 1.19 | Status: System Healthy | Interlock: RUN
+[14:54:10] Temp: 51.18C | Defect: 1.2 | Status: System Healthy | Interlock: RUN
+[14:54:11] Temp: 66.52C | Defect: 1.21 | Status: System Healthy | Interlock: RUN
+[14:54:12] Temp: 58.88C | Defect: 1.17 | Status: System Healthy | Interlock: RUN
+[14:54:13] Temp: 59.64C | Defect: 1.2 | Status: System Healthy | Interlock: RUN
+[14:54:14] Temp: 66.64C | Defect: 1.19 | Status: System Healthy | Interlock: RUN
+[14:54:15] Temp: 81.15C | Defect: 1.21 | Status: System Healthy | Interlock: RUN
+[14:54:16] Temp: 79.76C | Defect: 1.18 | Status: System Healthy | Interlock: RUN
+[14:54:17] Temp: 64.68C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:54:18] Temp: 79.6C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:54:19] Temp: 70.48C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:54:20] Temp: 59.82C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:54:22] Temp: 76.99C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:54:23] Temp: 65.96C | Defect: 1.64 | Status: System Healthy | Interlock: RUN
+[14:54:24] Temp: 55.16C | Defect: 1.68 | Status: System Healthy | Interlock: RUN
+[14:54:25] Temp: 75.34C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:54:26] Temp: 70.68C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:54:27] Temp: 64.55C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:54:28] Temp: 74.2C | Defect: 1.68 | Status: System Healthy | Interlock: RUN
+[14:54:29] Temp: 81.64C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:54:30] Temp: 87.98C | Defect: 1.69 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:54:31] Temp: 78.21C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:54:32] Temp: 87.82C | Defect: 1.82 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:54:33] Temp: 55.15C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:54:34] Temp: 70.21C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[14:54:35] Temp: 78.08C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:54:36] Temp: 78.95C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:54:37] Temp: 55.62C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[14:54:38] Temp: 55.61C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:54:39] Temp: 87.22C | Defect: 1.76 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:54:40] Temp: 80.28C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:54:41] Temp: 92.34C | Defect: 1.75 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:54:42] Temp: 77.45C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:54:43] Temp: 88.66C | Defect: 1.78 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:54:44] Temp: 81.36C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:54:45] Temp: 80.03C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:54:46] Temp: 56.89C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[14:54:47] Temp: 65.7C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:54:48] Temp: 90.12C | Defect: 1.79 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:54:49] Temp: 57.54C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:54:50] Temp: 51.69C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:54:51] Temp: 71.67C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[14:54:52] Temp: 51.86C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:54:53] Temp: 74.28C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:54:54] Temp: 53.33C | Defect: 1.4 | Status: System Healthy | Interlock: RUN
+[14:54:55] Temp: 82.54C | Defect: 1.25 | Status: System Healthy | Interlock: RUN
+[14:54:56] Temp: 55.81C | Defect: 1.47 | Status: System Healthy | Interlock: RUN
+[14:54:57] Temp: 79.93C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:54:58] Temp: 94.31C | Defect: 1.71 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:00] Temp: 94.59C | Defect: 1.73 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:01] Temp: 92.15C | Defect: 1.72 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:02] Temp: 52.75C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:55:03] Temp: 76.75C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:55:04] Temp: 68.99C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:55:05] Temp: 91.25C | Defect: 1.64 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:06] Temp: 76.56C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:55:07] Temp: 85.8C | Defect: 1.32 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:08] Temp: 68.18C | Defect: 1.25 | Status: System Healthy | Interlock: RUN
+[14:55:09] Temp: 79.79C | Defect: 1.29 | Status: System Healthy | Interlock: RUN
+[14:55:10] Temp: 92.01C | Defect: 1.26 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:11] Temp: 88.16C | Defect: 1.23 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:12] Temp: 69.37C | Defect: 1.27 | Status: System Healthy | Interlock: RUN
+[14:55:13] Temp: 67.04C | Defect: 1.21 | Status: System Healthy | Interlock: RUN
+[14:55:14] Temp: 59.31C | Defect: 1.25 | Status: System Healthy | Interlock: RUN
+[14:55:15] Temp: 88.4C | Defect: 1.22 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:16] Temp: 79.8C | Defect: 1.21 | Status: System Healthy | Interlock: RUN
+[14:55:17] Temp: 58.63C | Defect: 1.24 | Status: System Healthy | Interlock: RUN
+[14:55:18] Temp: 87.64C | Defect: 1.15 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:19] Temp: 72.39C | Defect: 1.13 | Status: System Healthy | Interlock: RUN
+[14:55:20] Temp: 73.87C | Defect: 1.21 | Status: System Healthy | Interlock: RUN
+[14:55:21] Temp: 69.18C | Defect: 1.18 | Status: System Healthy | Interlock: RUN
+[14:55:22] Temp: 94.21C | Defect: 1.13 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:23] Temp: 83.83C | Defect: 1.5 | Status: System Healthy | Interlock: RUN
+[14:55:24] Temp: 76.85C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:55:25] Temp: 74.76C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:55:26] Temp: 69.09C | Defect: 1.53 | Status: System Healthy | Interlock: RUN
+[14:55:27] Temp: 82.47C | Defect: 1.5 | Status: System Healthy | Interlock: RUN
+[14:55:28] Temp: 84.64C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[14:55:29] Temp: 79.07C | Defect: 1.44 | Status: System Healthy | Interlock: RUN
+[14:55:30] Temp: 88.22C | Defect: 1.53 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:31] Temp: 71.95C | Defect: 0.99 | Status: System Healthy | Interlock: RUN
+[14:55:32] Temp: 72.87C | Defect: 1.05 | Status: System Healthy | Interlock: RUN
+[14:55:33] Temp: 93.99C | Defect: 1.06 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:34] Temp: 75.43C | Defect: 1.01 | Status: System Healthy | Interlock: RUN
+[14:55:35] Temp: 91.79C | Defect: 0.99 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:36] Temp: 60.3C | Defect: 1.1 | Status: System Healthy | Interlock: RUN
+[14:55:37] Temp: 90.84C | Defect: 0.94 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:38] Temp: 62.91C | Defect: 1.03 | Status: System Healthy | Interlock: RUN
+[14:55:39] Temp: 83.81C | Defect: 0.94 | Status: System Healthy | Interlock: RUN
+[14:55:40] Temp: 78.1C | Defect: 0.97 | Status: System Healthy | Interlock: RUN
+[14:55:41] Temp: 94.16C | Defect: 0.84 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:43] Temp: 63.12C | Defect: 1.14 | Status: System Healthy | Interlock: RUN
+[14:55:44] Temp: 88.15C | Defect: 1.46 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:45] Temp: 90.55C | Defect: 1.48 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:46] Temp: 92.28C | Defect: 1.45 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:47] Temp: 60.13C | Defect: 1.4 | Status: System Healthy | Interlock: RUN
+[14:55:48] Temp: 81.27C | Defect: 1.4 | Status: System Healthy | Interlock: RUN
+[14:55:49] Temp: 84.8C | Defect: 1.37 | Status: System Healthy | Interlock: RUN
+[14:55:50] Temp: 93.29C | Defect: 1.15 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:51] Temp: 65.08C | Defect: 0.86 | Status: System Healthy | Interlock: RUN
+[14:55:52] Temp: 80.7C | Defect: 0.98 | Status: System Healthy | Interlock: RUN
+[14:55:53] Temp: 70.25C | Defect: 0.91 | Status: System Healthy | Interlock: RUN
+[14:55:54] Temp: 72.65C | Defect: 1.12 | Status: System Healthy | Interlock: RUN
+[14:55:55] Temp: 56.05C | Defect: 0.91 | Status: System Healthy | Interlock: RUN
+[14:55:56] Temp: 82.46C | Defect: 0.93 | Status: System Healthy | Interlock: RUN
+[14:55:57] Temp: 54.72C | Defect: 0.9 | Status: System Healthy | Interlock: RUN
+[14:55:58] Temp: 94.28C | Defect: 0.96 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:55:59] Temp: 88.3C | Defect: 0.97 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:00] Temp: 83.22C | Defect: 0.99 | Status: System Healthy | Interlock: RUN
+[14:56:01] Temp: 87.74C | Defect: 0.98 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:02] Temp: 73.66C | Defect: 0.83 | Status: System Healthy | Interlock: RUN
+[14:56:03] Temp: 84.21C | Defect: 1.27 | Status: System Healthy | Interlock: RUN
+[14:56:04] Temp: 64.92C | Defect: 1.33 | Status: System Healthy | Interlock: RUN
+[14:56:05] Temp: 52.17C | Defect: 1.22 | Status: System Healthy | Interlock: RUN
+[14:56:06] Temp: 88.29C | Defect: 1.21 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:07] Temp: 73.44C | Defect: 1.12 | Status: System Healthy | Interlock: RUN
+[14:56:08] Temp: 65.1C | Defect: 1.28 | Status: System Healthy | Interlock: RUN
+[14:56:09] Temp: 51.98C | Defect: 1.28 | Status: System Healthy | Interlock: RUN
+[14:56:10] Temp: 86.14C | Defect: 1.28 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:11] Temp: 93.92C | Defect: 1.32 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:12] Temp: 80.36C | Defect: 1.34 | Status: System Healthy | Interlock: RUN
+[14:56:13] Temp: 94.03C | Defect: 1.34 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:14] Temp: 63.18C | Defect: 1.35 | Status: System Healthy | Interlock: RUN
+[14:56:15] Temp: 91.77C | Defect: 1.36 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:16] Temp: 67.56C | Defect: 1.34 | Status: System Healthy | Interlock: RUN
+[14:56:17] Temp: 61.28C | Defect: 1.4 | Status: System Healthy | Interlock: RUN
+[14:56:18] Temp: 66.2C | Defect: 1.41 | Status: System Healthy | Interlock: RUN
+[14:56:19] Temp: 64.72C | Defect: 1.03 | Status: System Healthy | Interlock: RUN
+[14:56:20] Temp: 63.8C | Defect: 1.11 | Status: System Healthy | Interlock: RUN
+[14:56:22] Temp: 79.28C | Defect: 1.36 | Status: System Healthy | Interlock: RUN
+[14:56:23] Temp: 65.55C | Defect: 1.36 | Status: System Healthy | Interlock: RUN
+[14:56:24] Temp: 87.13C | Defect: 1.47 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:25] Temp: 56.94C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[14:56:26] Temp: 70.79C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:56:27] Temp: 79.37C | Defect: 1.58 | Status: System Healthy | Interlock: RUN
+[14:56:28] Temp: 70.81C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[14:56:29] Temp: 54.56C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:56:30] Temp: 70.77C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:56:31] Temp: 86.02C | Defect: 1.64 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:32] Temp: 85.71C | Defect: 1.65 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:33] Temp: 68.37C | Defect: 1.64 | Status: System Healthy | Interlock: RUN
+[14:56:34] Temp: 84.3C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:56:35] Temp: 58.22C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[14:56:36] Temp: 82.71C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:56:37] Temp: 80.63C | Defect: 1.64 | Status: System Healthy | Interlock: RUN
+[14:56:38] Temp: 50.17C | Defect: 1.66 | Status: System Healthy | Interlock: RUN
+[14:56:39] Temp: 64.46C | Defect: 1.66 | Status: System Healthy | Interlock: RUN
+[14:56:40] Temp: 85.3C | Defect: 1.68 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:41] Temp: 54.52C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:56:42] Temp: 70.73C | Defect: 1.66 | Status: System Healthy | Interlock: RUN
+[14:56:43] Temp: 60.07C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:56:44] Temp: 59.47C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:56:45] Temp: 57.04C | Defect: 1.7 | Status: System Healthy | Interlock: RUN
+[14:56:46] Temp: 87.0C | Defect: 1.71 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:47] Temp: 66.43C | Defect: 1.7 | Status: System Healthy | Interlock: RUN
+[14:56:48] Temp: 91.28C | Defect: 1.7 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:49] Temp: 77.88C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:56:50] Temp: 89.77C | Defect: 1.7 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:51] Temp: 85.13C | Defect: 1.68 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:52] Temp: 93.54C | Defect: 1.7 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:53] Temp: 56.98C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:56:54] Temp: 79.38C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[14:56:55] Temp: 93.01C | Defect: 1.76 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:56:56] Temp: 71.0C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:56:57] Temp: 83.17C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[14:56:58] Temp: 59.2C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:56:59] Temp: 86.91C | Defect: 1.81 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:00] Temp: 56.9C | Defect: 1.81 | Status: System Healthy | Interlock: RUN
+[14:57:01] Temp: 51.1C | Defect: 1.86 | Status: System Healthy | Interlock: RUN
+[14:57:02] Temp: 61.9C | Defect: 1.85 | Status: System Healthy | Interlock: RUN
+[14:57:03] Temp: 52.98C | Defect: 1.83 | Status: System Healthy | Interlock: RUN
+[14:57:04] Temp: 90.87C | Defect: 1.85 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:06] Temp: 89.94C | Defect: 1.87 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:07] Temp: 93.76C | Defect: 1.86 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:08] Temp: 66.1C | Defect: 1.87 | Status: System Healthy | Interlock: RUN
+[14:57:09] Temp: 78.1C | Defect: 1.86 | Status: System Healthy | Interlock: RUN
+[14:57:10] Temp: 65.87C | Defect: 1.87 | Status: System Healthy | Interlock: RUN
+[14:57:11] Temp: 81.99C | Defect: 1.83 | Status: System Healthy | Interlock: RUN
+[14:57:12] Temp: 89.5C | Defect: 1.81 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:13] Temp: 51.2C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:57:14] Temp: 61.09C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:57:15] Temp: 78.52C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:57:16] Temp: 73.11C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:57:17] Temp: 93.27C | Defect: 1.84 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:18] Temp: 92.9C | Defect: 1.83 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:19] Temp: 93.45C | Defect: 1.82 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:20] Temp: 63.0C | Defect: 1.84 | Status: System Healthy | Interlock: RUN
+[14:57:21] Temp: 68.14C | Defect: 1.82 | Status: System Healthy | Interlock: RUN
+[14:57:22] Temp: 65.42C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:57:23] Temp: 53.19C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:57:24] Temp: 61.51C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:57:25] Temp: 80.04C | Defect: 1.82 | Status: System Healthy | Interlock: RUN
+[14:57:26] Temp: 90.89C | Defect: 1.81 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:27] Temp: 78.16C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[14:57:28] Temp: 51.94C | Defect: 1.81 | Status: System Healthy | Interlock: RUN
+[14:57:29] Temp: 80.28C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:57:30] Temp: 92.7C | Defect: 1.82 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:31] Temp: 74.92C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:57:32] Temp: 93.02C | Defect: 1.79 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:33] Temp: 67.37C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:57:34] Temp: 94.17C | Defect: 1.78 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:35] Temp: 57.02C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:57:36] Temp: 64.52C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:57:37] Temp: 94.55C | Defect: 1.7 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:38] Temp: 93.43C | Defect: 1.71 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:39] Temp: 77.43C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[14:57:40] Temp: 85.69C | Defect: 1.69 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:41] Temp: 59.71C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[14:57:42] Temp: 83.05C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:57:43] Temp: 68.87C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:57:44] Temp: 91.14C | Defect: 1.7 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:46] Temp: 59.65C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:57:47] Temp: 79.67C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:57:48] Temp: 86.26C | Defect: 1.77 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:49] Temp: 72.85C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:57:50] Temp: 57.31C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:57:51] Temp: 71.63C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[14:57:52] Temp: 69.29C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[14:57:53] Temp: 57.68C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[14:57:54] Temp: 90.39C | Defect: 1.72 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:55] Temp: 61.26C | Defect: 1.73 | Status: System Healthy | Interlock: RUN
+[14:57:56] Temp: 52.53C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[14:57:57] Temp: 91.64C | Defect: 1.8 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:57:58] Temp: 76.84C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:57:59] Temp: 52.11C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:58:00] Temp: 82.52C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:58:01] Temp: 74.03C | Defect: 1.56 | Status: System Healthy | Interlock: RUN
+[14:58:02] Temp: 60.31C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:58:03] Temp: 58.2C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:58:04] Temp: 64.15C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:58:05] Temp: 74.99C | Defect: 1.58 | Status: System Healthy | Interlock: RUN
+[14:58:06] Temp: 66.65C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[14:58:07] Temp: 79.81C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[14:58:08] Temp: 76.41C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:58:09] Temp: 81.72C | Defect: 1.64 | Status: System Healthy | Interlock: RUN
+[14:58:10] Temp: 68.14C | Defect: 1.58 | Status: System Healthy | Interlock: RUN
+[14:58:11] Temp: 81.88C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[14:58:12] Temp: 50.51C | Defect: 1.27 | Status: System Healthy | Interlock: RUN
+[14:58:13] Temp: 65.93C | Defect: 1.64 | Status: System Healthy | Interlock: RUN
+[14:58:14] Temp: 64.21C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:58:15] Temp: 66.18C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:58:16] Temp: 50.11C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[14:58:17] Temp: 62.92C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[14:58:18] Temp: 58.48C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:58:19] Temp: 85.18C | Defect: 1.76 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:58:20] Temp: 77.76C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:58:21] Temp: 61.52C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[14:58:22] Temp: 58.79C | Defect: 1.7 | Status: System Healthy | Interlock: RUN
+[14:58:23] Temp: 78.1C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:58:24] Temp: 61.07C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:58:25] Temp: 51.21C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:58:27] Temp: 54.85C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:58:28] Temp: 82.89C | Defect: 1.73 | Status: System Healthy | Interlock: RUN
+[14:58:29] Temp: 81.95C | Defect: 1.81 | Status: System Healthy | Interlock: RUN
+[14:58:30] Temp: 66.77C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:58:31] Temp: 92.76C | Defect: 1.78 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:58:32] Temp: 91.64C | Defect: 1.78 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:58:33] Temp: 73.28C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:58:34] Temp: 60.18C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:58:35] Temp: 67.2C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:58:36] Temp: 71.93C | Defect: 1.73 | Status: System Healthy | Interlock: RUN
+[14:58:37] Temp: 79.36C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[14:58:38] Temp: 59.22C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:58:39] Temp: 59.95C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:58:40] Temp: 58.41C | Defect: 1.68 | Status: System Healthy | Interlock: RUN
+[14:58:41] Temp: 82.97C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:58:42] Temp: 79.72C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:58:43] Temp: 58.23C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[14:58:44] Temp: 51.36C | Defect: 1.84 | Status: System Healthy | Interlock: RUN
+[14:58:45] Temp: 51.82C | Defect: 1.84 | Status: System Healthy | Interlock: RUN
+[14:58:46] Temp: 59.53C | Defect: 1.85 | Status: System Healthy | Interlock: RUN
+[14:58:47] Temp: 61.12C | Defect: 1.82 | Status: System Healthy | Interlock: RUN
+[14:58:48] Temp: 90.92C | Defect: 1.84 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:58:49] Temp: 71.27C | Defect: 1.81 | Status: System Healthy | Interlock: RUN
+[14:58:50] Temp: 57.92C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:58:51] Temp: 93.02C | Defect: 1.84 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:58:52] Temp: 52.85C | Defect: 1.81 | Status: System Healthy | Interlock: RUN
+[14:58:53] Temp: 84.83C | Defect: 1.77 | Status: System Healthy | Interlock: RUN
+[14:58:54] Temp: 79.18C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[14:58:55] Temp: 94.08C | Defect: 1.81 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:58:56] Temp: 73.46C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:58:57] Temp: 89.04C | Defect: 1.8 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:58:58] Temp: 61.07C | Defect: 1.83 | Status: System Healthy | Interlock: RUN
+[14:58:59] Temp: 65.38C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:59:00] Temp: 67.05C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:59:01] Temp: 61.94C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:59:02] Temp: 75.47C | Defect: 1.79 | Status: System Healthy | Interlock: RUN
+[14:59:03] Temp: 79.85C | Defect: 1.82 | Status: System Healthy | Interlock: RUN
+[14:59:04] Temp: 63.87C | Defect: 1.82 | Status: System Healthy | Interlock: RUN
+[14:59:05] Temp: 75.63C | Defect: 1.82 | Status: System Healthy | Interlock: RUN
+[14:59:07] Temp: 86.6C | Defect: 1.76 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:08] Temp: 51.36C | Defect: 1.81 | Status: System Healthy | Interlock: RUN
+[14:59:09] Temp: 65.95C | Defect: 1.87 | Status: System Healthy | Interlock: RUN
+[14:59:10] Temp: 83.09C | Defect: 1.84 | Status: System Healthy | Interlock: RUN
+[14:59:11] Temp: 61.28C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:59:12] Temp: 61.71C | Defect: 1.81 | Status: System Healthy | Interlock: RUN
+[14:59:13] Temp: 65.94C | Defect: 1.85 | Status: System Healthy | Interlock: RUN
+[14:59:14] Temp: 53.95C | Defect: 1.84 | Status: System Healthy | Interlock: RUN
+[14:59:15] Temp: 70.03C | Defect: 1.91 | Status: System Healthy | Interlock: RUN
+[14:59:16] Temp: 77.03C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:59:17] Temp: 78.98C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[14:59:18] Temp: 85.64C | Defect: 1.78 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:19] Temp: 62.26C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:59:20] Temp: 87.34C | Defect: 1.71 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:21] Temp: 55.02C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[14:59:22] Temp: 54.92C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[14:59:23] Temp: 63.66C | Defect: 1.84 | Status: System Healthy | Interlock: RUN
+[14:59:24] Temp: 78.58C | Defect: 1.85 | Status: System Healthy | Interlock: RUN
+[14:59:25] Temp: 64.08C | Defect: 1.87 | Status: System Healthy | Interlock: RUN
+[14:59:26] Temp: 91.41C | Defect: 1.85 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:27] Temp: 53.93C | Defect: 1.91 | Status: System Healthy | Interlock: RUN
+[14:59:28] Temp: 84.61C | Defect: 1.87 | Status: System Healthy | Interlock: RUN
+[14:59:29] Temp: 60.24C | Defect: 1.84 | Status: System Healthy | Interlock: RUN
+[14:59:30] Temp: 90.49C | Defect: 1.86 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:31] Temp: 84.8C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[14:59:32] Temp: 66.93C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[14:59:33] Temp: 89.39C | Defect: 1.7 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:34] Temp: 78.78C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:59:35] Temp: 73.29C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[14:59:36] Temp: 60.75C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:59:37] Temp: 80.29C | Defect: 1.73 | Status: System Healthy | Interlock: RUN
+[14:59:38] Temp: 60.78C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[14:59:39] Temp: 90.98C | Defect: 1.76 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:40] Temp: 54.42C | Defect: 1.73 | Status: System Healthy | Interlock: RUN
+[14:59:41] Temp: 92.7C | Defect: 1.72 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:42] Temp: 60.35C | Defect: 1.73 | Status: System Healthy | Interlock: RUN
+[14:59:43] Temp: 63.92C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:59:44] Temp: 68.44C | Defect: 1.76 | Status: System Healthy | Interlock: RUN
+[14:59:45] Temp: 53.51C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[14:59:47] Temp: 82.51C | Defect: 1.69 | Status: System Healthy | Interlock: RUN
+[14:59:48] Temp: 52.9C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[14:59:49] Temp: 90.5C | Defect: 1.53 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:50] Temp: 80.3C | Defect: 1.57 | Status: System Healthy | Interlock: RUN
+[14:59:51] Temp: 88.21C | Defect: 1.56 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:52] Temp: 67.52C | Defect: 1.56 | Status: System Healthy | Interlock: RUN
+[14:59:53] Temp: 72.15C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:59:54] Temp: 64.97C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[14:59:55] Temp: 72.51C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[14:59:56] Temp: 93.76C | Defect: 1.67 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[14:59:57] Temp: 65.72C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[14:59:58] Temp: 84.36C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[14:59:59] Temp: 76.64C | Defect: 1.83 | Status: System Healthy | Interlock: RUN
+[15:00:00] Temp: 77.2C | Defect: 1.83 | Status: System Healthy | Interlock: RUN
+[15:00:01] Temp: 68.05C | Defect: 1.86 | Status: System Healthy | Interlock: RUN
+[15:00:02] Temp: 67.55C | Defect: 1.91 | Status: System Healthy | Interlock: RUN
+[15:00:03] Temp: 57.68C | Defect: 1.88 | Status: System Healthy | Interlock: RUN
+[15:00:04] Temp: 79.55C | Defect: 1.9 | Status: System Healthy | Interlock: RUN
+[15:00:05] Temp: 52.58C | Defect: 1.92 | Status: System Healthy | Interlock: RUN
+[15:00:06] Temp: 57.31C | Defect: 1.91 | Status: System Healthy | Interlock: RUN
+[15:00:07] Temp: 79.06C | Defect: 1.92 | Status: System Healthy | Interlock: RUN
+[15:00:08] Temp: 55.07C | Defect: 1.92 | Status: System Healthy | Interlock: RUN
+[15:00:09] Temp: 77.25C | Defect: 1.9 | Status: System Healthy | Interlock: RUN
+[15:00:10] Temp: 83.43C | Defect: 1.91 | Status: System Healthy | Interlock: RUN
+[15:00:11] Temp: 72.47C | Defect: 1.95 | Status: System Healthy | Interlock: RUN
+[15:00:12] Temp: 87.24C | Defect: 1.94 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:13] Temp: 94.84C | Defect: 1.75 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:14] Temp: 80.22C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[15:00:15] Temp: 56.47C | Defect: 1.85 | Status: System Healthy | Interlock: RUN
+[15:00:16] Temp: 76.94C | Defect: 1.87 | Status: System Healthy | Interlock: RUN
+[15:00:17] Temp: 61.26C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:00:18] Temp: 81.4C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:00:19] Temp: 91.23C | Defect: 2.04 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:20] Temp: 77.42C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:00:21] Temp: 58.74C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:00:22] Temp: 83.97C | Defect: 2.15 | Status: System Healthy | Interlock: RUN
+[15:00:23] Temp: 69.0C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:00:24] Temp: 64.97C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:00:26] Temp: 85.38C | Defect: 2.11 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:27] Temp: 61.55C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:00:28] Temp: 56.8C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:00:29] Temp: 56.19C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:00:30] Temp: 62.15C | Defect: 2.15 | Status: System Healthy | Interlock: RUN
+[15:00:31] Temp: 53.88C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:00:32] Temp: 62.98C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:00:33] Temp: 73.33C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:00:34] Temp: 60.69C | Defect: 2.18 | Status: System Healthy | Interlock: RUN
+[15:00:35] Temp: 69.38C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:00:36] Temp: 54.56C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:00:37] Temp: 59.77C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:00:38] Temp: 61.78C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:00:39] Temp: 93.54C | Defect: 2.11 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:40] Temp: 93.51C | Defect: 2.17 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:41] Temp: 90.06C | Defect: 2.16 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:42] Temp: 70.22C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:00:43] Temp: 63.48C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:00:44] Temp: 86.63C | Defect: 2.12 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:45] Temp: 74.36C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:00:46] Temp: 90.27C | Defect: 2.09 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:47] Temp: 92.66C | Defect: 2.06 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:48] Temp: 86.9C | Defect: 2.09 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:49] Temp: 92.28C | Defect: 2.05 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:00:50] Temp: 50.58C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:00:51] Temp: 59.21C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:00:52] Temp: 72.95C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:00:53] Temp: 58.77C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:00:54] Temp: 69.33C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:00:55] Temp: 73.52C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:00:56] Temp: 58.25C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:00:57] Temp: 64.37C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:00:58] Temp: 77.55C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:00:59] Temp: 56.56C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:01:00] Temp: 84.44C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:01:01] Temp: 84.83C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:01:02] Temp: 84.39C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:01:04] Temp: 86.71C | Defect: 1.51 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:05] Temp: 60.81C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[15:01:06] Temp: 88.13C | Defect: 1.74 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:07] Temp: 69.77C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[15:01:08] Temp: 79.44C | Defect: 1.72 | Status: System Healthy | Interlock: RUN
+[15:01:09] Temp: 66.4C | Defect: 1.74 | Status: System Healthy | Interlock: RUN
+[15:01:10] Temp: 65.81C | Defect: 1.8 | Status: System Healthy | Interlock: RUN
+[15:01:11] Temp: 54.03C | Defect: 1.75 | Status: System Healthy | Interlock: RUN
+[15:01:12] Temp: 91.43C | Defect: 1.81 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:13] Temp: 91.18C | Defect: 1.74 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:14] Temp: 84.23C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:01:15] Temp: 92.39C | Defect: 2.07 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:16] Temp: 78.44C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:01:17] Temp: 80.1C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:01:18] Temp: 54.9C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:01:19] Temp: 79.19C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:01:20] Temp: 77.35C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:01:21] Temp: 50.76C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:01:22] Temp: 70.56C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:01:23] Temp: 55.89C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:01:24] Temp: 94.1C | Defect: 2.07 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:25] Temp: 73.93C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:01:26] Temp: 80.97C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:01:27] Temp: 53.61C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:01:28] Temp: 76.69C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:01:29] Temp: 84.81C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:01:30] Temp: 63.69C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:01:31] Temp: 57.6C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:01:32] Temp: 76.15C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:01:33] Temp: 74.06C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:01:34] Temp: 83.64C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:01:35] Temp: 92.46C | Defect: 2.06 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:36] Temp: 82.2C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:01:37] Temp: 65.01C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:01:38] Temp: 94.77C | Defect: 2.07 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:39] Temp: 75.25C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:01:40] Temp: 70.93C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:01:41] Temp: 92.93C | Defect: 2.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:43] Temp: 57.4C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:01:44] Temp: 50.09C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:01:45] Temp: 65.21C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:01:46] Temp: 84.43C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:01:47] Temp: 85.55C | Defect: 1.99 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:01:48] Temp: 53.23C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:01:49] Temp: 63.84C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:01:50] Temp: 77.14C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:01:51] Temp: 52.46C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:01:52] Temp: 70.5C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:01:53] Temp: 71.62C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:01:54] Temp: 62.88C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:01:55] Temp: 57.39C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:01:56] Temp: 59.09C | Defect: 1.96 | Status: System Healthy | Interlock: RUN
+[15:01:57] Temp: 65.44C | Defect: 1.78 | Status: System Healthy | Interlock: RUN
+[15:01:58] Temp: 55.2C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:01:59] Temp: 52.58C | Defect: 2.21 | Status: System Healthy | Interlock: RUN
+[15:02:00] Temp: 55.33C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:02:01] Temp: 74.0C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:02:02] Temp: 76.71C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:02:03] Temp: 65.94C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:02:04] Temp: 72.42C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:02:05] Temp: 70.71C | Defect: 2.19 | Status: System Healthy | Interlock: RUN
+[15:02:06] Temp: 75.08C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:02:07] Temp: 58.24C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:02:08] Temp: 53.65C | Defect: 1.97 | Status: System Healthy | Interlock: RUN
+[15:02:09] Temp: 55.65C | Defect: 1.93 | Status: System Healthy | Interlock: RUN
+[15:02:10] Temp: 82.56C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:02:11] Temp: 69.49C | Defect: 1.96 | Status: System Healthy | Interlock: RUN
+[15:02:12] Temp: 51.16C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:02:13] Temp: 57.57C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:02:14] Temp: 53.79C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:02:15] Temp: 51.86C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:02:16] Temp: 64.66C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:02:17] Temp: 61.15C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:02:18] Temp: 51.65C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:02:19] Temp: 52.88C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:02:20] Temp: 69.25C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:02:21] Temp: 65.21C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:02:22] Temp: 90.23C | Defect: 2.14 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:23] Temp: 68.34C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:02:25] Temp: 91.59C | Defect: 2.15 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:26] Temp: 88.37C | Defect: 2.1 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:27] Temp: 80.19C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:02:28] Temp: 57.84C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:02:29] Temp: 60.26C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:02:30] Temp: 66.51C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:02:31] Temp: 59.8C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:02:32] Temp: 77.94C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:02:33] Temp: 63.42C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:02:34] Temp: 94.09C | Defect: 2.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:35] Temp: 60.67C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:02:36] Temp: 77.45C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:02:37] Temp: 71.38C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:02:38] Temp: 69.81C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:02:39] Temp: 60.82C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:02:40] Temp: 88.05C | Defect: 2.11 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:41] Temp: 68.6C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:02:42] Temp: 59.24C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:02:43] Temp: 80.89C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:02:44] Temp: 74.11C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:02:45] Temp: 74.2C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:02:46] Temp: 88.37C | Defect: 2.09 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:47] Temp: 82.16C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:02:48] Temp: 60.92C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:02:49] Temp: 77.36C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:02:50] Temp: 88.23C | Defect: 2.03 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:51] Temp: 58.0C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:02:52] Temp: 87.16C | Defect: 2.09 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:53] Temp: 57.76C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:02:54] Temp: 72.0C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:02:55] Temp: 92.72C | Defect: 2.08 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:56] Temp: 57.03C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:02:57] Temp: 93.9C | Defect: 2.08 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:02:58] Temp: 72.23C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:03:00] Temp: 73.38C | Defect: 2.17 | Status: System Healthy | Interlock: RUN
+[15:03:01] Temp: 91.34C | Defect: 2.12 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:02] Temp: 87.02C | Defect: 2.12 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:03] Temp: 53.74C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:03:04] Temp: 59.03C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:03:05] Temp: 91.37C | Defect: 2.07 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:06] Temp: 94.16C | Defect: 2.08 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:07] Temp: 91.7C | Defect: 2.06 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:08] Temp: 78.85C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:03:09] Temp: 87.67C | Defect: 2.07 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:10] Temp: 72.01C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:03:11] Temp: 76.33C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:03:12] Temp: 73.2C | Defect: 1.97 | Status: System Healthy | Interlock: RUN
+[15:03:13] Temp: 57.3C | Defect: 1.97 | Status: System Healthy | Interlock: RUN
+[15:03:14] Temp: 69.87C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:03:15] Temp: 93.26C | Defect: 1.99 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:16] Temp: 51.52C | Defect: 1.94 | Status: System Healthy | Interlock: RUN
+[15:03:17] Temp: 57.22C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:03:18] Temp: 70.59C | Defect: 1.95 | Status: System Healthy | Interlock: RUN
+[15:03:19] Temp: 90.97C | Defect: 1.96 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:20] Temp: 57.04C | Defect: 1.97 | Status: System Healthy | Interlock: RUN
+[15:03:21] Temp: 59.52C | Defect: 1.93 | Status: System Healthy | Interlock: RUN
+[15:03:22] Temp: 68.28C | Defect: 1.93 | Status: System Healthy | Interlock: RUN
+[15:03:23] Temp: 79.52C | Defect: 1.93 | Status: System Healthy | Interlock: RUN
+[15:03:24] Temp: 61.15C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:03:25] Temp: 80.31C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:03:26] Temp: 93.57C | Defect: 1.96 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:27] Temp: 89.23C | Defect: 1.97 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:28] Temp: 56.39C | Defect: 1.93 | Status: System Healthy | Interlock: RUN
+[15:03:29] Temp: 50.67C | Defect: 1.91 | Status: System Healthy | Interlock: RUN
+[15:03:30] Temp: 80.85C | Defect: 1.86 | Status: System Healthy | Interlock: RUN
+[15:03:31] Temp: 86.92C | Defect: 1.86 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:32] Temp: 76.79C | Defect: 1.89 | Status: System Healthy | Interlock: RUN
+[15:03:33] Temp: 67.56C | Defect: 1.9 | Status: System Healthy | Interlock: RUN
+[15:03:34] Temp: 72.24C | Defect: 1.95 | Status: System Healthy | Interlock: RUN
+[15:03:35] Temp: 65.66C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:03:36] Temp: 93.12C | Defect: 2.11 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:37] Temp: 61.79C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:03:38] Temp: 81.13C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:03:39] Temp: 76.92C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:03:40] Temp: 77.89C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:03:41] Temp: 74.47C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:03:43] Temp: 50.23C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:03:44] Temp: 74.13C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:03:45] Temp: 67.43C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:03:46] Temp: 79.95C | Defect: 1.97 | Status: System Healthy | Interlock: RUN
+[15:03:47] Temp: 60.61C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:03:48] Temp: 90.2C | Defect: 1.98 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:49] Temp: 64.9C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:03:50] Temp: 68.66C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:03:51] Temp: 93.98C | Defect: 2.06 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:52] Temp: 60.25C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:03:53] Temp: 63.05C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:03:54] Temp: 92.63C | Defect: 2.02 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:03:55] Temp: 69.2C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:03:56] Temp: 62.34C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:03:57] Temp: 50.69C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:03:58] Temp: 68.05C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:03:59] Temp: 82.94C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:00] Temp: 86.53C | Defect: 2.04 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:01] Temp: 59.31C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:02] Temp: 62.77C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:03] Temp: 54.39C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:04:04] Temp: 90.97C | Defect: 2.01 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:05] Temp: 64.46C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:04:06] Temp: 66.16C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:04:07] Temp: 79.33C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:04:08] Temp: 72.47C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:04:09] Temp: 79.93C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:04:10] Temp: 52.31C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:04:11] Temp: 68.12C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:12] Temp: 71.15C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:13] Temp: 66.61C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:04:14] Temp: 91.0C | Defect: 1.95 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:15] Temp: 83.78C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:04:16] Temp: 70.84C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:04:17] Temp: 58.9C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:04:18] Temp: 90.81C | Defect: 1.93 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:19] Temp: 73.48C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:04:20] Temp: 70.79C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:04:21] Temp: 68.34C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:04:22] Temp: 83.15C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:23] Temp: 83.04C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:04:24] Temp: 75.19C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:04:26] Temp: 69.89C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:27] Temp: 64.0C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:28] Temp: 64.8C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:04:29] Temp: 61.43C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:04:30] Temp: 66.98C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:31] Temp: 68.64C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:04:32] Temp: 89.34C | Defect: 2.02 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:33] Temp: 51.72C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:04:34] Temp: 61.92C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:04:35] Temp: 66.56C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:04:36] Temp: 53.68C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:04:37] Temp: 91.19C | Defect: 2.08 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:38] Temp: 53.67C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:04:39] Temp: 87.95C | Defect: 2.06 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:40] Temp: 92.36C | Defect: 2.01 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:41] Temp: 77.88C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:42] Temp: 87.53C | Defect: 2.02 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:43] Temp: 75.8C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:04:44] Temp: 55.47C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:04:45] Temp: 70.55C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:46] Temp: 53.26C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:04:47] Temp: 87.95C | Defect: 2.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:48] Temp: 85.38C | Defect: 1.99 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:04:49] Temp: 61.58C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:04:50] Temp: 83.03C | Defect: 1.97 | Status: System Healthy | Interlock: RUN
+[15:04:51] Temp: 65.72C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:04:52] Temp: 58.36C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:04:53] Temp: 70.62C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:04:54] Temp: 60.13C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:04:55] Temp: 82.59C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:04:56] Temp: 58.7C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:04:57] Temp: 56.69C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:04:58] Temp: 53.06C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:04:59] Temp: 80.36C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:05:00] Temp: 75.59C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:05:01] Temp: 70.96C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:05:02] Temp: 85.56C | Defect: 2.03 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:03] Temp: 92.81C | Defect: 2.01 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:05] Temp: 91.88C | Defect: 1.99 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:06] Temp: 53.12C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:05:07] Temp: 74.0C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:05:08] Temp: 70.54C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:05:09] Temp: 50.11C | Defect: 1.97 | Status: System Healthy | Interlock: RUN
+[15:05:10] Temp: 94.09C | Defect: 2.01 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:11] Temp: 68.63C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:05:12] Temp: 59.0C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:05:13] Temp: 62.97C | Defect: 2.03 | Status: System Healthy | Interlock: RUN
+[15:05:14] Temp: 52.99C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:05:15] Temp: 69.67C | Defect: 1.99 | Status: System Healthy | Interlock: RUN
+[15:05:16] Temp: 60.82C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:05:17] Temp: 55.24C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:05:18] Temp: 68.38C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:05:19] Temp: 77.42C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:05:20] Temp: 69.9C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:05:21] Temp: 75.06C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:05:22] Temp: 69.13C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:05:23] Temp: 90.28C | Defect: 2.11 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:24] Temp: 75.55C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:05:25] Temp: 54.09C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:05:26] Temp: 53.45C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:05:27] Temp: 50.2C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:05:28] Temp: 52.14C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:05:29] Temp: 78.31C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:05:30] Temp: 53.88C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:05:31] Temp: 55.02C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:05:32] Temp: 57.56C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:05:33] Temp: 84.08C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:05:34] Temp: 80.52C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:05:35] Temp: 91.36C | Defect: 2.09 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:36] Temp: 68.1C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:05:37] Temp: 90.81C | Defect: 2.1 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:38] Temp: 67.53C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:05:39] Temp: 87.13C | Defect: 2.12 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:40] Temp: 66.12C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:05:41] Temp: 56.44C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:05:43] Temp: 65.57C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:05:44] Temp: 64.65C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:05:45] Temp: 69.8C | Defect: 2.08 | Status: System Healthy | Interlock: RUN
+[15:05:46] Temp: 69.51C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:05:47] Temp: 63.0C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:05:48] Temp: 86.92C | Defect: 2.11 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:49] Temp: 90.43C | Defect: 2.1 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:50] Temp: 50.3C | Defect: 2.09 | Status: System Healthy | Interlock: RUN
+[15:05:51] Temp: 60.93C | Defect: 2.1 | Status: System Healthy | Interlock: RUN
+[15:05:52] Temp: 87.09C | Defect: 2.08 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:53] Temp: 86.69C | Defect: 2.07 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:54] Temp: 69.12C | Defect: 1.87 | Status: System Healthy | Interlock: RUN
+[15:05:55] Temp: 61.1C | Defect: 1.9 | Status: System Healthy | Interlock: RUN
+[15:05:56] Temp: 50.19C | Defect: 1.97 | Status: System Healthy | Interlock: RUN
+[15:05:57] Temp: 75.79C | Defect: 1.96 | Status: System Healthy | Interlock: RUN
+[15:05:58] Temp: 92.3C | Defect: 1.99 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:05:59] Temp: 79.53C | Defect: 2.0 | Status: System Healthy | Interlock: RUN
+[15:06:00] Temp: 64.33C | Defect: 1.95 | Status: System Healthy | Interlock: RUN
+[15:06:01] Temp: 88.76C | Defect: 1.98 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:02] Temp: 87.3C | Defect: 2.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:03] Temp: 62.06C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:06:04] Temp: 84.16C | Defect: 1.98 | Status: System Healthy | Interlock: RUN
+[15:06:05] Temp: 58.53C | Defect: 1.93 | Status: System Healthy | Interlock: RUN
+[15:06:06] Temp: 72.91C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:06:07] Temp: 75.91C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:06:08] Temp: 92.05C | Defect: 2.19 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:09] Temp: 75.17C | Defect: 2.15 | Status: System Healthy | Interlock: RUN
+[15:06:10] Temp: 82.51C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:06:11] Temp: 86.11C | Defect: 2.13 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:12] Temp: 78.55C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:06:13] Temp: 85.49C | Defect: 2.14 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:14] Temp: 65.56C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:06:15] Temp: 71.53C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:06:16] Temp: 68.62C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:06:17] Temp: 57.39C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:06:18] Temp: 85.2C | Defect: 1.87 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:19] Temp: 80.22C | Defect: 1.94 | Status: System Healthy | Interlock: RUN
+[15:06:20] Temp: 70.34C | Defect: 1.9 | Status: System Healthy | Interlock: RUN
+[15:06:21] Temp: 63.15C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:06:22] Temp: 86.61C | Defect: 2.16 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:23] Temp: 83.42C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:06:24] Temp: 92.35C | Defect: 2.22 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:25] Temp: 79.37C | Defect: 2.26 | Status: System Healthy | Interlock: RUN
+[15:06:26] Temp: 70.64C | Defect: 2.02 | Status: System Healthy | Interlock: RUN
+[15:06:28] Temp: 59.65C | Defect: 1.9 | Status: System Healthy | Interlock: RUN
+[15:06:29] Temp: 93.98C | Defect: 2.03 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:30] Temp: 87.68C | Defect: 2.01 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:31] Temp: 91.74C | Defect: 2.12 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:32] Temp: 71.78C | Defect: 2.07 | Status: System Healthy | Interlock: RUN
+[15:06:33] Temp: 88.79C | Defect: 1.9 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:34] Temp: 87.64C | Defect: 2.16 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:35] Temp: 82.6C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:06:36] Temp: 93.61C | Defect: 2.08 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:37] Temp: 85.75C | Defect: 2.14 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:38] Temp: 63.79C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:06:39] Temp: 54.68C | Defect: 2.19 | Status: System Healthy | Interlock: RUN
+[15:06:40] Temp: 89.88C | Defect: 2.17 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:41] Temp: 94.26C | Defect: 2.18 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:42] Temp: 64.34C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:06:43] Temp: 78.34C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:06:44] Temp: 70.35C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:06:45] Temp: 51.68C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:06:46] Temp: 70.3C | Defect: 2.23 | Status: System Healthy | Interlock: RUN
+[15:06:47] Temp: 57.63C | Defect: 2.15 | Status: System Healthy | Interlock: RUN
+[15:06:48] Temp: 50.2C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:06:49] Temp: 76.45C | Defect: 2.05 | Status: System Healthy | Interlock: RUN
+[15:06:50] Temp: 88.83C | Defect: 2.07 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:51] Temp: 83.69C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:06:52] Temp: 85.21C | Defect: 2.11 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:53] Temp: 62.89C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:06:54] Temp: 65.9C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:06:55] Temp: 88.87C | Defect: 2.19 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:56] Temp: 64.89C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:06:57] Temp: 80.85C | Defect: 2.18 | Status: System Healthy | Interlock: RUN
+[15:06:58] Temp: 94.48C | Defect: 2.21 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:06:59] Temp: 85.9C | Defect: 2.23 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:00] Temp: 90.78C | Defect: 2.02 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:01] Temp: 59.4C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:07:02] Temp: 82.49C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:07:03] Temp: 60.43C | Defect: 2.2 | Status: System Healthy | Interlock: RUN
+[15:07:04] Temp: 62.93C | Defect: 2.19 | Status: System Healthy | Interlock: RUN
+[15:07:06] Temp: 63.11C | Defect: 2.19 | Status: System Healthy | Interlock: RUN
+[15:07:07] Temp: 89.92C | Defect: 2.15 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:08] Temp: 55.98C | Defect: 2.19 | Status: System Healthy | Interlock: RUN
+[15:07:09] Temp: 72.17C | Defect: 2.23 | Status: System Healthy | Interlock: RUN
+[15:07:10] Temp: 52.14C | Defect: 2.22 | Status: System Healthy | Interlock: RUN
+[15:07:11] Temp: 84.75C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:07:12] Temp: 55.67C | Defect: 2.19 | Status: System Healthy | Interlock: RUN
+[15:07:13] Temp: 63.78C | Defect: 2.3 | Status: System Healthy | Interlock: RUN
+[15:07:14] Temp: 89.59C | Defect: 2.32 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:15] Temp: 75.49C | Defect: 2.3 | Status: System Healthy | Interlock: RUN
+[15:07:16] Temp: 75.5C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:07:17] Temp: 60.31C | Defect: 2.26 | Status: System Healthy | Interlock: RUN
+[15:07:18] Temp: 53.89C | Defect: 2.17 | Status: System Healthy | Interlock: RUN
+[15:07:19] Temp: 60.6C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:07:20] Temp: 90.29C | Defect: 2.13 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:21] Temp: 55.87C | Defect: 2.12 | Status: System Healthy | Interlock: RUN
+[15:07:22] Temp: 75.19C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:07:23] Temp: 50.71C | Defect: 2.2 | Status: System Healthy | Interlock: RUN
+[15:07:24] Temp: 69.1C | Defect: 2.23 | Status: System Healthy | Interlock: RUN
+[15:07:25] Temp: 88.08C | Defect: 2.21 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:26] Temp: 73.52C | Defect: 2.21 | Status: System Healthy | Interlock: RUN
+[15:07:27] Temp: 74.68C | Defect: 2.22 | Status: System Healthy | Interlock: RUN
+[15:07:28] Temp: 50.81C | Defect: 2.22 | Status: System Healthy | Interlock: RUN
+[15:07:29] Temp: 93.93C | Defect: 2.25 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:30] Temp: 56.87C | Defect: 2.2 | Status: System Healthy | Interlock: RUN
+[15:07:31] Temp: 72.77C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:07:32] Temp: 84.43C | Defect: 2.22 | Status: System Healthy | Interlock: RUN
+[15:07:33] Temp: 78.12C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:07:34] Temp: 76.39C | Defect: 2.28 | Status: System Healthy | Interlock: RUN
+[15:07:35] Temp: 55.33C | Defect: 2.22 | Status: System Healthy | Interlock: RUN
+[15:07:36] Temp: 65.26C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:07:37] Temp: 71.82C | Defect: 2.2 | Status: System Healthy | Interlock: RUN
+[15:07:38] Temp: 66.09C | Defect: 2.25 | Status: System Healthy | Interlock: RUN
+[15:07:39] Temp: 89.59C | Defect: 2.22 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:40] Temp: 65.16C | Defect: 2.25 | Status: System Healthy | Interlock: RUN
+[15:07:41] Temp: 53.85C | Defect: 2.25 | Status: System Healthy | Interlock: RUN
+[15:07:42] Temp: 74.68C | Defect: 2.31 | Status: System Healthy | Interlock: RUN
+[15:07:43] Temp: 85.86C | Defect: 2.25 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:44] Temp: 92.93C | Defect: 2.14 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:46] Temp: 71.11C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:07:47] Temp: 69.4C | Defect: 2.15 | Status: System Healthy | Interlock: RUN
+[15:07:48] Temp: 91.92C | Defect: 2.13 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:49] Temp: 64.77C | Defect: 2.5 | Status: System Healthy | Interlock: RUN
+[15:07:50] Temp: 74.99C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:07:51] Temp: 61.82C | Defect: 2.11 | Status: System Healthy | Interlock: RUN
+[15:07:52] Temp: 72.23C | Defect: 2.04 | Status: System Healthy | Interlock: RUN
+[15:07:53] Temp: 73.84C | Defect: 2.13 | Status: System Healthy | Interlock: RUN
+[15:07:54] Temp: 85.2C | Defect: 2.12 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:55] Temp: 72.0C | Defect: 2.06 | Status: System Healthy | Interlock: RUN
+[15:07:56] Temp: 91.41C | Defect: 1.98 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:07:57] Temp: 54.84C | Defect: 1.9 | Status: System Healthy | Interlock: RUN
+[15:07:58] Temp: 58.42C | Defect: 2.33 | Status: System Healthy | Interlock: RUN
+[15:07:59] Temp: 66.55C | Defect: 2.25 | Status: System Healthy | Interlock: RUN
+[15:08:00] Temp: 86.01C | Defect: 2.31 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:01] Temp: 74.94C | Defect: 2.33 | Status: System Healthy | Interlock: RUN
+[15:08:02] Temp: 74.9C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:08:03] Temp: 72.71C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:08:04] Temp: 89.78C | Defect: 2.29 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:05] Temp: 89.58C | Defect: 2.32 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:06] Temp: 63.3C | Defect: 2.32 | Status: System Healthy | Interlock: RUN
+[15:08:07] Temp: 60.0C | Defect: 2.32 | Status: System Healthy | Interlock: RUN
+[15:08:08] Temp: 76.18C | Defect: 2.26 | Status: System Healthy | Interlock: RUN
+[15:08:09] Temp: 55.4C | Defect: 2.26 | Status: System Healthy | Interlock: RUN
+[15:08:10] Temp: 63.5C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:08:11] Temp: 78.02C | Defect: 2.22 | Status: System Healthy | Interlock: RUN
+[15:08:12] Temp: 83.91C | Defect: 2.25 | Status: System Healthy | Interlock: RUN
+[15:08:13] Temp: 51.4C | Defect: 2.23 | Status: System Healthy | Interlock: RUN
+[15:08:14] Temp: 73.13C | Defect: 2.23 | Status: System Healthy | Interlock: RUN
+[15:08:15] Temp: 88.16C | Defect: 2.28 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:16] Temp: 92.27C | Defect: 2.21 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:17] Temp: 86.99C | Defect: 2.28 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:18] Temp: 89.37C | Defect: 2.22 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:19] Temp: 69.19C | Defect: 2.22 | Status: System Healthy | Interlock: RUN
+[15:08:20] Temp: 59.79C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:08:21] Temp: 71.92C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:08:22] Temp: 59.41C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:08:23] Temp: 57.14C | Defect: 2.25 | Status: System Healthy | Interlock: RUN
+[15:08:25] Temp: 89.51C | Defect: 2.3 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:26] Temp: 61.59C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:08:27] Temp: 52.88C | Defect: 2.28 | Status: System Healthy | Interlock: RUN
+[15:08:28] Temp: 86.21C | Defect: 2.28 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:29] Temp: 92.77C | Defect: 2.27 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:30] Temp: 70.69C | Defect: 2.26 | Status: System Healthy | Interlock: RUN
+[15:08:31] Temp: 93.67C | Defect: 2.27 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:32] Temp: 83.73C | Defect: 2.28 | Status: System Healthy | Interlock: RUN
+[15:08:33] Temp: 63.44C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:08:34] Temp: 53.11C | Defect: 2.31 | Status: System Healthy | Interlock: RUN
+[15:08:35] Temp: 67.67C | Defect: 2.34 | Status: System Healthy | Interlock: RUN
+[15:08:36] Temp: 91.79C | Defect: 2.28 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:37] Temp: 56.06C | Defect: 2.3 | Status: System Healthy | Interlock: RUN
+[15:08:38] Temp: 70.41C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:08:39] Temp: 75.6C | Defect: 2.14 | Status: System Healthy | Interlock: RUN
+[15:08:40] Temp: 87.69C | Defect: 2.16 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:41] Temp: 94.44C | Defect: 2.26 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:42] Temp: 70.32C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:08:43] Temp: 61.08C | Defect: 2.18 | Status: System Healthy | Interlock: RUN
+[15:08:44] Temp: 79.88C | Defect: 2.24 | Status: System Healthy | Interlock: RUN
+[15:08:45] Temp: 70.77C | Defect: 2.29 | Status: System Healthy | Interlock: RUN
+[15:08:46] Temp: 58.05C | Defect: 2.17 | Status: System Healthy | Interlock: RUN
+[15:08:47] Temp: 82.97C | Defect: 2.16 | Status: System Healthy | Interlock: RUN
+[15:08:48] Temp: 91.65C | Defect: 2.21 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:49] Temp: 50.31C | Defect: 2.23 | Status: System Healthy | Interlock: RUN
+[15:08:50] Temp: 73.39C | Defect: 2.22 | Status: System Healthy | Interlock: RUN
+[15:08:51] Temp: 60.58C | Defect: 2.18 | Status: System Healthy | Interlock: RUN
+[15:08:52] Temp: 52.54C | Defect: 2.26 | Status: System Healthy | Interlock: RUN
+[15:08:53] Temp: 89.32C | Defect: 2.24 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:54] Temp: 65.17C | Defect: 2.01 | Status: System Healthy | Interlock: RUN
+[15:08:55] Temp: 69.1C | Defect: 1.86 | Status: System Healthy | Interlock: RUN
+[15:08:56] Temp: 94.01C | Defect: 1.92 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:08:57] Temp: 76.71C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[15:08:58] Temp: 81.11C | Defect: 1.05 | Status: System Healthy | Interlock: RUN
+[15:08:59] Temp: 62.45C | Defect: 1.43 | Status: System Healthy | Interlock: RUN
+[15:09:00] Temp: 62.54C | Defect: 1.39 | Status: System Healthy | Interlock: RUN
+[15:09:01] Temp: 67.0C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[15:09:02] Temp: 52.66C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[15:09:03] Temp: 73.66C | Defect: 1.51 | Status: System Healthy | Interlock: RUN
+[15:09:04] Temp: 50.46C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[15:09:05] Temp: 73.49C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[15:09:06] Temp: 61.32C | Defect: 0.81 | Status: System Healthy | Interlock: RUN
+[15:09:08] Temp: 57.25C | Defect: 1.13 | Status: System Healthy | Interlock: RUN
+[15:09:09] Temp: 78.66C | Defect: 1.12 | Status: System Healthy | Interlock: RUN
+[15:09:10] Temp: 90.9C | Defect: 1.39 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:11] Temp: 57.95C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[15:09:12] Temp: 65.64C | Defect: 1.38 | Status: System Healthy | Interlock: RUN
+[15:09:13] Temp: 57.69C | Defect: 1.03 | Status: System Healthy | Interlock: RUN
+[15:09:14] Temp: 82.61C | Defect: 1.2 | Status: System Healthy | Interlock: RUN
+[15:09:15] Temp: 86.08C | Defect: 1.16 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:16] Temp: 58.59C | Defect: 1.09 | Status: System Healthy | Interlock: RUN
+[15:09:17] Temp: 59.95C | Defect: 1.1 | Status: System Healthy | Interlock: RUN
+[15:09:18] Temp: 76.68C | Defect: 1.08 | Status: System Healthy | Interlock: RUN
+[15:09:19] Temp: 85.79C | Defect: 1.07 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:20] Temp: 67.63C | Defect: 1.07 | Status: System Healthy | Interlock: RUN
+[15:09:21] Temp: 53.71C | Defect: 0.96 | Status: System Healthy | Interlock: RUN
+[15:09:22] Temp: 71.04C | Defect: 1.46 | Status: System Healthy | Interlock: RUN
+[15:09:23] Temp: 70.91C | Defect: 1.37 | Status: System Healthy | Interlock: RUN
+[15:09:24] Temp: 75.46C | Defect: 1.32 | Status: System Healthy | Interlock: RUN
+[15:09:25] Temp: 76.22C | Defect: 1.29 | Status: System Healthy | Interlock: RUN
+[15:09:26] Temp: 78.62C | Defect: 1.34 | Status: System Healthy | Interlock: RUN
+[15:09:27] Temp: 70.95C | Defect: 1.39 | Status: System Healthy | Interlock: RUN
+[15:09:28] Temp: 67.96C | Defect: 1.28 | Status: System Healthy | Interlock: RUN
+[15:09:29] Temp: 72.68C | Defect: 1.06 | Status: System Healthy | Interlock: RUN
+[15:09:30] Temp: 86.94C | Defect: 1.28 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:31] Temp: 85.4C | Defect: 1.11 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:32] Temp: 73.92C | Defect: 1.02 | Status: System Healthy | Interlock: RUN
+[15:09:33] Temp: 77.09C | Defect: 1.35 | Status: System Healthy | Interlock: RUN
+[15:09:34] Temp: 82.44C | Defect: 1.45 | Status: System Healthy | Interlock: RUN
+[15:09:35] Temp: 62.75C | Defect: 1.11 | Status: System Healthy | Interlock: RUN
+[15:09:36] Temp: 62.3C | Defect: 1.2 | Status: System Healthy | Interlock: RUN
+[15:09:37] Temp: 72.15C | Defect: 1.2 | Status: System Healthy | Interlock: RUN
+[15:09:38] Temp: 86.86C | Defect: 1.49 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:39] Temp: 78.86C | Defect: 1.57 | Status: System Healthy | Interlock: RUN
+[15:09:40] Temp: 66.43C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[15:09:41] Temp: 76.48C | Defect: 1.57 | Status: System Healthy | Interlock: RUN
+[15:09:42] Temp: 81.58C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[15:09:43] Temp: 54.82C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[15:09:45] Temp: 80.49C | Defect: 1.61 | Status: System Healthy | Interlock: RUN
+[15:09:46] Temp: 80.86C | Defect: 1.63 | Status: System Healthy | Interlock: RUN
+[15:09:47] Temp: 84.16C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[15:09:48] Temp: 73.66C | Defect: 1.32 | Status: System Healthy | Interlock: RUN
+[15:09:49] Temp: 93.78C | Defect: 1.19 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:50] Temp: 70.7C | Defect: 1.15 | Status: System Healthy | Interlock: RUN
+[15:09:51] Temp: 88.15C | Defect: 1.15 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:52] Temp: 70.04C | Defect: 1.17 | Status: System Healthy | Interlock: RUN
+[15:09:53] Temp: 67.58C | Defect: 1.1 | Status: System Healthy | Interlock: RUN
+[15:09:54] Temp: 93.47C | Defect: 1.18 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:09:55] Temp: 72.32C | Defect: 1.16 | Status: System Healthy | Interlock: RUN
+[15:09:56] Temp: 66.72C | Defect: 1.19 | Status: System Healthy | Interlock: RUN
+[15:09:57] Temp: 76.14C | Defect: 1.19 | Status: System Healthy | Interlock: RUN
+[15:09:58] Temp: 82.98C | Defect: 1.31 | Status: System Healthy | Interlock: RUN
+[15:09:59] Temp: 74.53C | Defect: 1.22 | Status: System Healthy | Interlock: RUN
+[15:10:00] Temp: 75.65C | Defect: 1.22 | Status: System Healthy | Interlock: RUN
+[15:10:01] Temp: 56.42C | Defect: 1.33 | Status: System Healthy | Interlock: RUN
+[15:10:02] Temp: 94.49C | Defect: 1.22 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:03] Temp: 94.02C | Defect: 1.34 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:04] Temp: 91.44C | Defect: 1.29 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:05] Temp: 84.73C | Defect: 1.37 | Status: System Healthy | Interlock: RUN
+[15:10:06] Temp: 55.97C | Defect: 1.62 | Status: System Healthy | Interlock: RUN
+[15:10:07] Temp: 50.13C | Defect: 1.58 | Status: System Healthy | Interlock: RUN
+[15:10:08] Temp: 62.61C | Defect: 1.6 | Status: System Healthy | Interlock: RUN
+[15:10:09] Temp: 52.19C | Defect: 1.67 | Status: System Healthy | Interlock: RUN
+[15:10:10] Temp: 63.5C | Defect: 1.65 | Status: System Healthy | Interlock: RUN
+[15:10:11] Temp: 64.97C | Defect: 1.71 | Status: System Healthy | Interlock: RUN
+[15:10:12] Temp: 79.3C | Defect: 1.66 | Status: System Healthy | Interlock: RUN
+[15:10:13] Temp: 50.0C | Defect: 1.37 | Status: System Healthy | Interlock: RUN
+[15:10:14] Temp: 66.36C | Defect: 1.24 | Status: System Healthy | Interlock: RUN
+[15:10:15] Temp: 74.18C | Defect: 1.05 | Status: System Healthy | Interlock: RUN
+[15:10:16] Temp: 62.18C | Defect: 1.41 | Status: System Healthy | Interlock: RUN
+[15:10:17] Temp: 51.63C | Defect: 1.41 | Status: System Healthy | Interlock: RUN
+[15:10:18] Temp: 85.74C | Defect: 1.47 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:19] Temp: 77.82C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[15:10:20] Temp: 53.67C | Defect: 1.48 | Status: System Healthy | Interlock: RUN
+[15:10:21] Temp: 71.16C | Defect: 1.42 | Status: System Healthy | Interlock: RUN
+[15:10:22] Temp: 60.93C | Defect: 1.47 | Status: System Healthy | Interlock: RUN
+[15:10:24] Temp: 73.96C | Defect: 1.46 | Status: System Healthy | Interlock: RUN
+[15:10:25] Temp: 59.84C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[15:10:26] Temp: 62.73C | Defect: 1.45 | Status: System Healthy | Interlock: RUN
+[15:10:27] Temp: 54.79C | Defect: 1.44 | Status: System Healthy | Interlock: RUN
+[15:10:28] Temp: 92.78C | Defect: 1.36 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:29] Temp: 58.39C | Defect: 1.44 | Status: System Healthy | Interlock: RUN
+[15:10:30] Temp: 51.75C | Defect: 1.47 | Status: System Healthy | Interlock: RUN
+[15:10:31] Temp: 71.96C | Defect: 1.36 | Status: System Healthy | Interlock: RUN
+[15:10:32] Temp: 93.91C | Defect: 1.2 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:33] Temp: 66.83C | Defect: 1.18 | Status: System Healthy | Interlock: RUN
+[15:10:34] Temp: 85.97C | Defect: 1.25 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:35] Temp: 79.36C | Defect: 1.3 | Status: System Healthy | Interlock: RUN
+[15:10:36] Temp: 81.33C | Defect: 1.29 | Status: System Healthy | Interlock: RUN
+[15:10:37] Temp: 65.3C | Defect: 1.36 | Status: System Healthy | Interlock: RUN
+[15:10:38] Temp: 66.3C | Defect: 1.31 | Status: System Healthy | Interlock: RUN
+[15:10:39] Temp: 61.37C | Defect: 1.38 | Status: System Healthy | Interlock: RUN
+[15:10:40] Temp: 82.22C | Defect: 1.3 | Status: System Healthy | Interlock: RUN
+[15:10:41] Temp: 71.06C | Defect: 1.31 | Status: System Healthy | Interlock: RUN
+[15:10:42] Temp: 64.17C | Defect: 1.29 | Status: System Healthy | Interlock: RUN
+[15:10:43] Temp: 84.06C | Defect: 1.3 | Status: System Healthy | Interlock: RUN
+[15:10:44] Temp: 82.03C | Defect: 1.45 | Status: System Healthy | Interlock: RUN
+[15:10:45] Temp: 91.92C | Defect: 1.53 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:46] Temp: 57.98C | Defect: 1.15 | Status: System Healthy | Interlock: RUN
+[15:10:47] Temp: 84.87C | Defect: 1.15 | Status: System Healthy | Interlock: RUN
+[15:10:48] Temp: 89.75C | Defect: 1.17 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:49] Temp: 58.21C | Defect: 1.16 | Status: System Healthy | Interlock: RUN
+[15:10:50] Temp: 90.3C | Defect: 1.21 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:51] Temp: 59.3C | Defect: 1.21 | Status: System Healthy | Interlock: RUN
+[15:10:52] Temp: 54.79C | Defect: 1.16 | Status: System Healthy | Interlock: RUN
+[15:10:53] Temp: 79.74C | Defect: 1.4 | Status: System Healthy | Interlock: RUN
+[15:10:54] Temp: 71.16C | Defect: 1.42 | Status: System Healthy | Interlock: RUN
+[15:10:55] Temp: 62.24C | Defect: 1.42 | Status: System Healthy | Interlock: RUN
+[15:10:56] Temp: 82.3C | Defect: 1.37 | Status: System Healthy | Interlock: RUN
+[15:10:57] Temp: 87.98C | Defect: 1.4 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:10:58] Temp: 67.99C | Defect: 1.33 | Status: System Healthy | Interlock: RUN
+[15:10:59] Temp: 50.61C | Defect: 1.41 | Status: System Healthy | Interlock: RUN
+[15:11:00] Temp: 94.96C | Defect: 1.46 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:01] Temp: 88.53C | Defect: 1.41 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:03] Temp: 91.94C | Defect: 1.41 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:04] Temp: 77.07C | Defect: 1.36 | Status: System Healthy | Interlock: RUN
+[15:11:05] Temp: 82.33C | Defect: 1.39 | Status: System Healthy | Interlock: RUN
+[15:11:06] Temp: 77.38C | Defect: 1.32 | Status: System Healthy | Interlock: RUN
+[15:11:07] Temp: 53.94C | Defect: 1.36 | Status: System Healthy | Interlock: RUN
+[15:11:08] Temp: 73.26C | Defect: 1.43 | Status: System Healthy | Interlock: RUN
+[15:11:09] Temp: 69.1C | Defect: 1.42 | Status: System Healthy | Interlock: RUN
+[15:11:10] Temp: 81.19C | Defect: 1.38 | Status: System Healthy | Interlock: RUN
+[15:11:11] Temp: 75.87C | Defect: 1.41 | Status: System Healthy | Interlock: RUN
+[15:11:12] Temp: 81.2C | Defect: 1.4 | Status: System Healthy | Interlock: RUN
+[15:11:13] Temp: 67.32C | Defect: 1.43 | Status: System Healthy | Interlock: RUN
+[15:11:14] Temp: 63.21C | Defect: 1.38 | Status: System Healthy | Interlock: RUN
+[15:11:15] Temp: 70.33C | Defect: 1.37 | Status: System Healthy | Interlock: RUN
+[15:11:16] Temp: 62.23C | Defect: 1.39 | Status: System Healthy | Interlock: RUN
+[15:11:17] Temp: 86.33C | Defect: 1.39 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:18] Temp: 77.0C | Defect: 1.46 | Status: System Healthy | Interlock: RUN
+[15:11:19] Temp: 61.24C | Defect: 1.42 | Status: System Healthy | Interlock: RUN
+[15:11:20] Temp: 73.04C | Defect: 1.41 | Status: System Healthy | Interlock: RUN
+[15:11:21] Temp: 69.77C | Defect: 1.37 | Status: System Healthy | Interlock: RUN
+[15:11:22] Temp: 68.44C | Defect: 1.34 | Status: System Healthy | Interlock: RUN
+[15:11:23] Temp: 61.9C | Defect: 1.45 | Status: System Healthy | Interlock: RUN
+[15:11:24] Temp: 90.72C | Defect: 1.54 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:25] Temp: 86.97C | Defect: 1.58 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:26] Temp: 89.64C | Defect: 1.56 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:27] Temp: 74.38C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[15:11:28] Temp: 53.24C | Defect: 1.52 | Status: System Healthy | Interlock: RUN
+[15:11:29] Temp: 75.47C | Defect: 1.54 | Status: System Healthy | Interlock: RUN
+[15:11:30] Temp: 85.74C | Defect: 1.53 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:31] Temp: 61.51C | Defect: 1.55 | Status: System Healthy | Interlock: RUN
+[15:11:32] Temp: 53.32C | Defect: 0.85 | Status: System Healthy | Interlock: RUN
+[15:11:33] Temp: 82.82C | Defect: 0.84 | Status: System Healthy | Interlock: RUN
+[15:11:34] Temp: 80.58C | Defect: 0.93 | Status: System Healthy | Interlock: RUN
+[15:11:35] Temp: 77.9C | Defect: 1.09 | Status: System Healthy | Interlock: RUN
+[15:11:36] Temp: 71.43C | Defect: 0.94 | Status: System Healthy | Interlock: RUN
+[15:11:37] Temp: 85.6C | Defect: 0.96 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:38] Temp: 65.67C | Defect: 1.09 | Status: System Healthy | Interlock: RUN
+[15:11:39] Temp: 59.02C | Defect: 1.19 | Status: System Healthy | Interlock: RUN
+[15:11:40] Temp: 93.88C | Defect: 1.44 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:41] Temp: 50.02C | Defect: 1.49 | Status: System Healthy | Interlock: RUN
+[15:11:42] Temp: 53.09C | Defect: 1.44 | Status: System Healthy | Interlock: RUN
+[15:11:43] Temp: 79.55C | Defect: 1.59 | Status: System Healthy | Interlock: RUN
+[15:11:45] Temp: 81.93C | Defect: 1.18 | Status: System Healthy | Interlock: RUN
+[15:11:46] Temp: 51.26C | Defect: 1.32 | Status: System Healthy | Interlock: RUN
+[15:11:47] Temp: 90.02C | Defect: 1.05 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:48] Temp: 59.29C | Defect: 1.04 | Status: System Healthy | Interlock: RUN
+[15:11:49] Temp: 75.48C | Defect: 1.03 | Status: System Healthy | Interlock: RUN
+[15:11:50] Temp: 72.16C | Defect: 1.25 | Status: System Healthy | Interlock: RUN
+[15:11:51] Temp: 72.74C | Defect: 1.17 | Status: System Healthy | Interlock: RUN
+[15:11:52] Temp: 72.66C | Defect: 1.14 | Status: System Healthy | Interlock: RUN
+[15:11:53] Temp: 58.82C | Defect: 1.35 | Status: System Healthy | Interlock: RUN
+[15:11:54] Temp: 68.02C | Defect: 1.32 | Status: System Healthy | Interlock: RUN
+[15:11:55] Temp: 91.74C | Defect: 1.34 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:56] Temp: 88.58C | Defect: 1.27 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:11:57] Temp: 53.5C | Defect: 1.27 | Status: System Healthy | Interlock: RUN
+[15:11:58] Temp: 63.06C | Defect: 1.06 | Status: System Healthy | Interlock: RUN
+[15:11:59] Temp: 86.79C | Defect: 1.3 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:00] Temp: 63.0C | Defect: 1.25 | Status: System Healthy | Interlock: RUN
+[15:12:01] Temp: 77.87C | Defect: 1.27 | Status: System Healthy | Interlock: RUN
+[15:12:02] Temp: 84.19C | Defect: 1.27 | Status: System Healthy | Interlock: RUN
+[15:12:03] Temp: 81.82C | Defect: 1.22 | Status: System Healthy | Interlock: RUN
+[15:12:04] Temp: 61.38C | Defect: 1.04 | Status: System Healthy | Interlock: RUN
+[15:12:05] Temp: 65.2C | Defect: 1.06 | Status: System Healthy | Interlock: RUN
+[15:12:06] Temp: 70.47C | Defect: 1.04 | Status: System Healthy | Interlock: RUN
+[15:12:07] Temp: 54.22C | Defect: 0.92 | Status: System Healthy | Interlock: RUN
+[15:12:08] Temp: 67.06C | Defect: 1.06 | Status: System Healthy | Interlock: RUN
+[15:12:09] Temp: 64.08C | Defect: 1.23 | Status: System Healthy | Interlock: RUN
+[15:12:10] Temp: 55.8C | Defect: 0.94 | Status: System Healthy | Interlock: RUN
+[15:12:11] Temp: 52.36C | Defect: 1.11 | Status: System Healthy | Interlock: RUN
+[15:12:12] Temp: 68.92C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:13] Temp: 75.19C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:14] Temp: 91.84C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:15] Temp: 86.73C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:16] Temp: 87.19C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:17] Temp: 51.89C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:18] Temp: 57.6C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:19] Temp: 52.33C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:20] Temp: 58.35C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:21] Temp: 91.02C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:22] Temp: 89.98C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:24] Temp: 94.27C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:25] Temp: 58.52C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:26] Temp: 76.41C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:27] Temp: 94.75C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:28] Temp: 72.32C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:29] Temp: 60.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:30] Temp: 89.52C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:31] Temp: 78.45C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:32] Temp: 63.13C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:33] Temp: 70.04C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:34] Temp: 79.89C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:35] Temp: 58.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:36] Temp: 92.23C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:37] Temp: 56.66C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:38] Temp: 82.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:39] Temp: 88.39C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:40] Temp: 51.74C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:41] Temp: 82.71C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:42] Temp: 65.61C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:43] Temp: 60.22C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:44] Temp: 86.71C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:45] Temp: 51.1C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:46] Temp: 64.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:47] Temp: 57.97C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:48] Temp: 76.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:49] Temp: 77.89C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:50] Temp: 91.41C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:51] Temp: 90.36C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:52] Temp: 90.26C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:12:53] Temp: 82.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:54] Temp: 77.69C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:55] Temp: 62.86C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:56] Temp: 81.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:57] Temp: 51.68C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:58] Temp: 50.61C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:12:59] Temp: 69.16C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:00] Temp: 66.96C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:01] Temp: 54.38C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:02] Temp: 90.27C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:03] Temp: 77.78C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:04] Temp: 56.03C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:05] Temp: 69.83C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:06] Temp: 68.61C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:08] Temp: 89.75C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:09] Temp: 77.36C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:10] Temp: 58.74C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:11] Temp: 61.35C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:12] Temp: 58.32C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:13] Temp: 69.73C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:14] Temp: 57.92C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:15] Temp: 80.98C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:16] Temp: 62.96C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:17] Temp: 50.49C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:18] Temp: 67.38C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:19] Temp: 73.58C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:20] Temp: 70.97C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:21] Temp: 83.73C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:22] Temp: 54.15C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:23] Temp: 82.89C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:24] Temp: 71.19C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:25] Temp: 78.08C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:26] Temp: 94.35C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:27] Temp: 83.72C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:28] Temp: 81.37C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:29] Temp: 85.28C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:30] Temp: 92.28C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:31] Temp: 64.42C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:32] Temp: 70.13C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:33] Temp: 89.44C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:34] Temp: 85.6C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:35] Temp: 92.38C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:36] Temp: 52.91C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:37] Temp: 77.41C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:38] Temp: 85.21C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:39] Temp: 78.24C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:40] Temp: 62.19C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:41] Temp: 80.3C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:42] Temp: 68.7C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:43] Temp: 53.81C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:44] Temp: 93.09C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:45] Temp: 91.69C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:47] Temp: 55.27C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:48] Temp: 62.2C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:49] Temp: 72.63C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:50] Temp: 91.27C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:51] Temp: 68.18C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:52] Temp: 51.67C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:53] Temp: 81.37C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:54] Temp: 70.85C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:55] Temp: 54.65C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:56] Temp: 85.2C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:57] Temp: 55.07C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:13:58] Temp: 91.67C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:13:59] Temp: 63.95C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:00] Temp: 58.04C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:01] Temp: 54.98C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:02] Temp: 87.51C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:03] Temp: 87.36C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:04] Temp: 62.15C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:05] Temp: 58.71C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:06] Temp: 70.68C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:07] Temp: 90.17C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:08] Temp: 78.98C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:09] Temp: 89.88C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:10] Temp: 71.65C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:11] Temp: 85.1C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:12] Temp: 62.98C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:13] Temp: 83.55C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:14] Temp: 68.01C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:15] Temp: 92.47C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:16] Temp: 60.27C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:17] Temp: 53.1C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:18] Temp: 67.66C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:19] Temp: 92.34C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:20] Temp: 56.85C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:21] Temp: 61.81C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:22] Temp: 69.78C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:23] Temp: 94.97C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:24] Temp: 75.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:26] Temp: 91.58C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:27] Temp: 94.27C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:28] Temp: 85.99C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:29] Temp: 83.33C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:30] Temp: 93.9C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:31] Temp: 81.81C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:32] Temp: 50.43C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:33] Temp: 82.66C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:34] Temp: 64.57C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:35] Temp: 75.97C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:36] Temp: 65.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:37] Temp: 86.39C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:38] Temp: 62.95C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:39] Temp: 56.91C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:40] Temp: 66.79C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:41] Temp: 73.06C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:42] Temp: 73.87C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:43] Temp: 80.25C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:44] Temp: 56.16C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:45] Temp: 78.36C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:46] Temp: 87.22C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:47] Temp: 81.94C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:48] Temp: 86.15C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:49] Temp: 58.88C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:50] Temp: 52.38C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:51] Temp: 94.55C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:52] Temp: 74.79C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:53] Temp: 80.1C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:54] Temp: 84.48C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:55] Temp: 68.28C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:56] Temp: 92.17C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:14:57] Temp: 81.02C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:58] Temp: 72.93C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:14:59] Temp: 68.93C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:00] Temp: 50.95C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:01] Temp: 81.45C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:02] Temp: 57.28C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:04] Temp: 67.03C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:05] Temp: 82.22C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:06] Temp: 81.87C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:07] Temp: 53.13C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:08] Temp: 92.7C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:09] Temp: 54.46C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:10] Temp: 58.43C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:11] Temp: 63.15C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:12] Temp: 65.0C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:13] Temp: 80.12C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:14] Temp: 73.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:15] Temp: 88.61C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:16] Temp: 66.08C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:17] Temp: 52.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:18] Temp: 73.57C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:19] Temp: 90.33C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:20] Temp: 71.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:21] Temp: 90.29C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:22] Temp: 91.98C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:23] Temp: 54.12C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:24] Temp: 55.09C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:25] Temp: 76.46C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:26] Temp: 87.93C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:27] Temp: 62.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:28] Temp: 70.04C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:29] Temp: 61.09C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:30] Temp: 79.96C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:31] Temp: 61.02C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:32] Temp: 65.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:33] Temp: 79.91C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:34] Temp: 66.97C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:35] Temp: 80.75C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:36] Temp: 79.19C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:37] Temp: 90.06C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:38] Temp: 79.71C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:39] Temp: 80.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:40] Temp: 63.64C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:41] Temp: 89.83C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:42] Temp: 81.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:43] Temp: 68.75C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:44] Temp: 52.91C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:45] Temp: 55.42C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:47] Temp: 87.52C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:48] Temp: 69.33C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:49] Temp: 80.98C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:50] Temp: 53.86C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:51] Temp: 80.67C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:52] Temp: 51.43C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:53] Temp: 68.06C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:54] Temp: 73.07C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:55] Temp: 60.96C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:56] Temp: 85.68C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:15:57] Temp: 67.1C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:58] Temp: 60.53C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:15:59] Temp: 90.74C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:00] Temp: 71.52C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:01] Temp: 60.84C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:02] Temp: 73.78C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:03] Temp: 79.69C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:04] Temp: 70.53C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:05] Temp: 76.9C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:06] Temp: 79.27C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:07] Temp: 68.18C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:08] Temp: 71.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:09] Temp: 86.18C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:10] Temp: 54.16C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:11] Temp: 74.72C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:12] Temp: 83.6C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:13] Temp: 92.07C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:14] Temp: 52.4C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:15] Temp: 74.03C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:16] Temp: 79.64C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:17] Temp: 87.52C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:18] Temp: 89.74C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:19] Temp: 82.09C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:20] Temp: 82.7C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:21] Temp: 51.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:22] Temp: 77.56C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:23] Temp: 93.74C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:24] Temp: 53.83C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:25] Temp: 65.93C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:26] Temp: 84.97C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:27] Temp: 77.93C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:29] Temp: 70.36C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:30] Temp: 86.22C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:31] Temp: 58.35C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:32] Temp: 57.48C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:33] Temp: 80.96C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:34] Temp: 84.28C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:35] Temp: 74.58C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:36] Temp: 88.47C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:37] Temp: 92.57C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:38] Temp: 77.89C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:39] Temp: 81.38C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:40] Temp: 84.17C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:41] Temp: 86.64C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:42] Temp: 65.12C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:43] Temp: 59.48C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:44] Temp: 53.88C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:45] Temp: 64.75C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:46] Temp: 68.46C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:47] Temp: 55.16C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:48] Temp: 90.42C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:49] Temp: 54.56C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:50] Temp: 58.15C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:51] Temp: 87.93C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:16:52] Temp: 78.43C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:53] Temp: 73.39C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:54] Temp: 53.67C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:55] Temp: 68.69C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:56] Temp: 79.32C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:57] Temp: 61.46C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:58] Temp: 74.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:16:59] Temp: 53.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:00] Temp: 80.12C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:01] Temp: 87.9C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:02] Temp: 57.07C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:03] Temp: 60.51C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:04] Temp: 64.56C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:05] Temp: 94.33C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:06] Temp: 77.39C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:07] Temp: 86.29C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:08] Temp: 57.17C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:09] Temp: 62.02C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:10] Temp: 91.3C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:12] Temp: 86.95C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:13] Temp: 51.14C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:14] Temp: 90.22C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:15] Temp: 57.27C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:16] Temp: 76.89C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:17] Temp: 51.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:18] Temp: 83.23C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:19] Temp: 76.84C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:20] Temp: 70.49C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:21] Temp: 72.49C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:22] Temp: 93.45C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:23] Temp: 84.54C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:24] Temp: 58.26C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:25] Temp: 72.24C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:26] Temp: 69.91C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:27] Temp: 63.06C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:28] Temp: 77.36C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:29] Temp: 70.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:30] Temp: 80.14C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:31] Temp: 65.93C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:32] Temp: 72.99C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:33] Temp: 87.06C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:34] Temp: 54.78C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:35] Temp: 90.75C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:36] Temp: 91.67C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:37] Temp: 82.52C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:38] Temp: 87.74C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:39] Temp: 68.72C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:40] Temp: 65.48C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:41] Temp: 54.92C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:42] Temp: 62.55C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:43] Temp: 69.8C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:44] Temp: 57.18C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:45] Temp: 51.53C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:46] Temp: 61.61C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:47] Temp: 51.92C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:48] Temp: 59.43C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:49] Temp: 72.57C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:50] Temp: 89.25C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:51] Temp: 72.79C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:52] Temp: 83.67C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:53] Temp: 94.71C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:54] Temp: 87.35C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:56] Temp: 74.02C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:57] Temp: 89.59C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:17:58] Temp: 81.94C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:17:59] Temp: 84.01C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:00] Temp: 89.03C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:01] Temp: 75.35C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:02] Temp: 87.68C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:03] Temp: 63.68C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:04] Temp: 82.51C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:05] Temp: 77.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:06] Temp: 94.2C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:07] Temp: 74.13C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:08] Temp: 62.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:09] Temp: 53.45C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:10] Temp: 89.33C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:11] Temp: 60.03C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:12] Temp: 54.18C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:13] Temp: 83.49C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:14] Temp: 73.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:15] Temp: 81.27C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:16] Temp: 68.84C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:17] Temp: 53.08C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:18] Temp: 82.02C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:19] Temp: 61.25C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:20] Temp: 73.25C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:21] Temp: 74.95C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:22] Temp: 74.92C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:23] Temp: 82.49C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:24] Temp: 61.39C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:25] Temp: 76.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:26] Temp: 58.27C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:27] Temp: 75.91C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:28] Temp: 86.79C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:29] Temp: 53.48C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:30] Temp: 89.11C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:31] Temp: 61.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:32] Temp: 62.59C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:33] Temp: 91.72C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:34] Temp: 81.46C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:36] Temp: 72.87C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:37] Temp: 67.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:38] Temp: 67.39C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:39] Temp: 52.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:40] Temp: 94.5C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:41] Temp: 84.52C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:42] Temp: 75.31C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:43] Temp: 84.94C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:44] Temp: 78.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:45] Temp: 66.66C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:46] Temp: 85.8C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:47] Temp: 72.41C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:48] Temp: 80.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:49] Temp: 72.24C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:50] Temp: 60.51C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:51] Temp: 90.2C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:52] Temp: 73.24C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:53] Temp: 72.25C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:54] Temp: 69.07C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:55] Temp: 51.83C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:56] Temp: 91.24C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:57] Temp: 70.88C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:18:58] Temp: 91.32C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:18:59] Temp: 70.84C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:00] Temp: 93.41C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:01] Temp: 69.04C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:02] Temp: 91.53C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:03] Temp: 54.99C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:04] Temp: 51.41C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:05] Temp: 75.07C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:06] Temp: 62.81C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:07] Temp: 69.06C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:08] Temp: 74.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:09] Temp: 70.1C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:10] Temp: 78.3C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:11] Temp: 75.8C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:12] Temp: 56.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:13] Temp: 88.45C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:14] Temp: 84.32C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:16] Temp: 71.58C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:17] Temp: 65.85C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:18] Temp: 89.52C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:19] Temp: 54.61C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:20] Temp: 84.47C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:21] Temp: 69.82C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:22] Temp: 88.28C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:23] Temp: 73.71C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:24] Temp: 72.56C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:25] Temp: 61.83C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:26] Temp: 79.07C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:27] Temp: 94.95C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:28] Temp: 92.83C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:29] Temp: 91.63C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:30] Temp: 66.16C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:31] Temp: 74.35C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:32] Temp: 70.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:33] Temp: 70.66C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:34] Temp: 78.37C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:35] Temp: 82.51C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:36] Temp: 65.7C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:37] Temp: 74.26C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:38] Temp: 76.98C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:39] Temp: 63.75C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:40] Temp: 92.34C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:41] Temp: 73.5C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:42] Temp: 51.05C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:43] Temp: 51.15C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:44] Temp: 69.4C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:45] Temp: 90.72C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:46] Temp: 78.85C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:47] Temp: 59.15C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:48] Temp: 57.92C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:49] Temp: 93.17C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:50] Temp: 83.45C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:51] Temp: 91.1C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:52] Temp: 54.58C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:53] Temp: 83.46C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:54] Temp: 51.98C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:55] Temp: 75.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:19:57] Temp: 90.59C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:58] Temp: 94.08C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:19:59] Temp: 52.09C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:00] Temp: 88.4C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:01] Temp: 58.54C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:02] Temp: 85.2C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:03] Temp: 66.8C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:04] Temp: 63.23C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:05] Temp: 64.2C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:06] Temp: 89.7C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:07] Temp: 59.26C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:08] Temp: 84.24C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:09] Temp: 56.5C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:10] Temp: 63.64C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:11] Temp: 50.78C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:12] Temp: 54.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:13] Temp: 72.23C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:14] Temp: 89.53C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:15] Temp: 53.31C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:16] Temp: 79.0C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:17] Temp: 78.77C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:18] Temp: 79.72C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:19] Temp: 90.03C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:20] Temp: 93.71C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:21] Temp: 93.47C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:22] Temp: 75.06C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:23] Temp: 78.27C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:24] Temp: 87.54C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:25] Temp: 81.14C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:26] Temp: 72.73C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:27] Temp: 55.67C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:28] Temp: 54.49C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:29] Temp: 71.11C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:30] Temp: 93.7C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:31] Temp: 50.47C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:32] Temp: 94.09C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:33] Temp: 56.68C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:34] Temp: 75.79C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:35] Temp: 53.26C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:36] Temp: 88.96C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:37] Temp: 52.45C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:38] Temp: 93.04C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:39] Temp: 51.69C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:40] Temp: 92.59C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:42] Temp: 80.47C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:43] Temp: 53.1C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:44] Temp: 60.17C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:45] Temp: 87.21C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:46] Temp: 80.5C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:47] Temp: 84.61C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:48] Temp: 78.46C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:49] Temp: 84.39C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:50] Temp: 54.0C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:51] Temp: 82.23C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:52] Temp: 86.76C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:53] Temp: 60.67C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:54] Temp: 71.16C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:55] Temp: 94.71C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:20:56] Temp: 50.7C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:57] Temp: 80.29C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:58] Temp: 75.78C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:20:59] Temp: 77.46C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:00] Temp: 91.63C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:21:01] Temp: 85.31C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:21:02] Temp: 89.39C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:21:03] Temp: 88.52C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:21:04] Temp: 69.66C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:05] Temp: 51.08C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:06] Temp: 55.44C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:07] Temp: 81.97C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:08] Temp: 71.02C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:09] Temp: 56.93C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:10] Temp: 67.76C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:11] Temp: 63.19C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:12] Temp: 66.53C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:13] Temp: 52.65C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:14] Temp: 73.55C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:15] Temp: 76.9C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:16] Temp: 87.12C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:21:17] Temp: 53.75C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:18] Temp: 81.27C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:19] Temp: 59.86C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:20] Temp: 61.39C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:21] Temp: 73.78C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:23] Temp: 59.51C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:24] Temp: 87.66C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:21:25] Temp: 57.39C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:26] Temp: 78.32C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:27] Temp: 50.71C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:28] Temp: 82.37C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:29] Temp: 80.21C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:30] Temp: 63.51C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:31] Temp: 77.62C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:32] Temp: 89.61C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:21:33] Temp: 63.38C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:34] Temp: 85.22C | Defect: 0.0 | Status: CRITICAL: OVERHEATING | Interlock: EMERGENCY_STOP: OVERHEAT
+[15:21:35] Temp: 74.33C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
+[15:21:36] Temp: 68.3C | Defect: 0.0 | Status: System Healthy | Interlock: RUN
